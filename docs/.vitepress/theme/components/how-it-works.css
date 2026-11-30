@@ -3,7 +3,7 @@
   padding: 12px 16px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
-  background: var(--vp-c-bg-alt);
+  background: var(--st-doc-panel-bg);
 }
 
 .st-how-page .st-how-nav p {
@@ -43,7 +43,7 @@
   padding: 14px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
-  background: var(--vp-c-bg-alt);
+  background: var(--st-doc-panel-bg);
 }
 
 .st-how-page .st-how-step:not(:last-child)::after {
@@ -90,7 +90,7 @@
 .st-how-page .st-how-step-accent,
 .st-how-page .st-how-result {
   border-color: var(--st-nav-active-border);
-  background: var(--vp-c-brand-soft);
+  background: var(--st-doc-panel-bg-accent);
 }
 
 .st-how-page .st-how-step-accent .st-how-number {
@@ -103,7 +103,7 @@
   padding: 20px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
-  background: var(--vp-c-bg-alt);
+  background: var(--st-doc-panel-bg);
 }
 
 .st-how-page .st-how-store {
@@ -125,7 +125,7 @@
   padding: 12px 14px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 6px;
-  background: var(--vp-c-bg-soft);
+  background: var(--st-doc-panel-bg-soft);
 }
 
 .st-how-page .st-how-node > span,
@@ -151,7 +151,7 @@
   padding: 20px 14px;
   border: 1px solid var(--st-nav-active-border);
   border-radius: 8px;
-  background: var(--vp-c-brand-soft);
+  background: var(--st-doc-panel-bg-accent);
   text-align: center;
 }
 
@@ -264,7 +264,7 @@
   overflow: hidden;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
-  background: var(--vp-c-bg-alt);
+  background: var(--st-doc-panel-bg);
 }
 
 .st-how-page .st-how-card-title {
@@ -274,7 +274,7 @@
   gap: 8px;
   padding: 12px 16px;
   border-bottom: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft);
+  background: var(--st-doc-panel-bg-soft);
 }
 
 .st-how-page .st-how-card-title > span {
@@ -305,7 +305,7 @@
   margin: 16px 0;
   padding: 12px;
   border-radius: 6px;
-  background: var(--vp-c-bg-soft);
+  background: var(--st-doc-panel-bg-soft);
   line-height: 1.8;
 }
 
@@ -336,7 +336,7 @@
   gap: 6px 8px;
   padding: 12px;
   border-radius: 6px;
-  background: var(--vp-c-bg-soft);
+  background: var(--st-doc-panel-bg-soft);
   color: var(--vp-c-text-2);
   font-size: 11px;
 }
@@ -353,7 +353,7 @@
 
 .st-how-page .st-how-coverage-new {
   border-color: var(--st-nav-active-border);
-  background: var(--vp-c-brand-soft);
+  background: var(--st-doc-panel-bg-accent);
   color: var(--vp-c-brand-1);
 }
 

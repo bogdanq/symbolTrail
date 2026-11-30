@@ -23,40 +23,53 @@ import "./.vitepress/theme/components/how-it-works.css";
 
 ## Из исходников в базу {#pipeline}
 
-Индексатор проходит по JavaScript- и TypeScript-файлам выбранных репозиториев. Сначала он собирает структуру кода, затем разрешает цели связей и записывает результат в SQLite.
+Команда `npm run filegraph` запускает сборку индекса. SymbolTrail находит файлы JavaScript и TypeScript в выбранных репозиториях.
 
-<figure class="st-how-diagram" aria-label="Пять стадий: сканирование, разбор AST, необязательный Git blame, разрешение связей, запись SQLite">
-  <ol class="st-how-flow" role="list">
+<figure class="st-how-diagram" aria-label="Разбор кода, поиск файлов по импортам, семантический анализ и запись в SQLite">
+  <ol class="st-how-flow st-how-flow-four" role="list">
     <li class="st-how-step">
       <span class="st-how-number" aria-hidden="true">1</span>
-      <strong>Сканирование</strong>
-      <p>Корни, список файлов и изменения с прошлой сборки.</p>
+      <strong>Разобрать код</strong>
+      <p>Tree-sitter разбирает файл. SymbolTrail сохраняет объявления, импорты, экспорты и точные места использования.</p>
     </li>
     <li class="st-how-step">
       <span class="st-how-number" aria-hidden="true">2</span>
-      <strong>Разбор AST</strong>
-      <p>Импорты, экспорты, объявления и места использования.</p>
+      <strong>Найти файлы</strong>
+      <p>По пути в импорте SymbolTrail находит нужный файл.</p>
     </li>
     <li class="st-how-step">
       <span class="st-how-number" aria-hidden="true">3</span>
-      <strong>История Git</strong>
-      <p>Авторы и коммиты строк, если включён <code>--blame</code>.</p>
-    </li>
-    <li class="st-how-step">
-      <span class="st-how-number" aria-hidden="true">4</span>
-      <strong>Разрешение связей</strong>
-      <p>Цели вызовов и использований с учётом TypeScript.</p>
+      <strong>Семантический анализ</strong>
+      <p>SymbolTrail ищет объявления по именам и импортам. Если цель зависит от типа объекта, помогает TypeScript.</p>
     </li>
     <li class="st-how-step st-how-step-accent">
-      <span class="st-how-number" aria-hidden="true">5</span>
-      <strong>Запись SQLite</strong>
-      <p>Готовые данные для MCP, CLI и веб-интерфейса.</p>
+      <span class="st-how-number" aria-hidden="true">4</span>
+      <strong>Сохранить граф</strong>
+      <p>Связи попадают в SQLite. Их читают MCP, CLI и веб-интерфейс.</p>
     </li>
   </ol>
-  <figcaption>Стадии идут последовательно. Внутри разбора и разрешения связей работают параллельные исполнители.</figcaption>
+  <figcaption>Разбор файлов и поиск целей могут выполняться параллельно внутри своих этапов.</figcaption>
 </figure>
 
-Tree-sitter разбирает файл в синтаксическое дерево. Из этого дерева индексатор извлекает импорты, объявления, места использования и черновик экспортов. Затем он связывает файлы и объявления, включая зависимости между репозиториями. Вычислительные стадии завершаются до публикации новых данных в базе.
+### Как SymbolTrail разбирает один файл
+
+Функция `foo` в `a.js` вызывает `bar()` и сразу запускает `run()` у результата.
+
+```js
+import { bar } from "./b.js";
+
+export function foo() {
+  return bar().run();
+}
+```
+
+В строке с `return` парсер видит два вызова. Он запоминает, где они стоят и что оба находятся в `foo`. Если на одной строке написано `client.run(); cache.run()`, он сохранит и точное место каждого вызова, и имя объекта.
+
+`bar()` легко найти по импорту из `b.js`. Чтобы найти `run()`, SymbolTrail спрашивает TypeScript, что возвращает `bar()`. В карточке `callees` можно увидеть оба вызова из `foo` и перейти к их объявлениям. Если возможных целей несколько, карточка может показать варианты.
+
+Можно импортировать `bar` под именем `make` и вызвать `make()`. Парсер сохранит оба имени, и переход всё равно приведёт к `bar` в `b.js`. В JSX он отмечает места, где используются компоненты вроде `<App />`.
+
+С флагом `--blame` SymbolTrail также добавляет сведения о том, кто и в каком коммите менял строки.
 
 ## Одна база для связанных репозиториев
 
@@ -91,31 +104,31 @@ Tree-sitter разбирает файл в синтаксическое дере
 
 Для каждого репозитория изменения записываются транзакцией. Запросы используют уже опубликованные данные; следующий запуск индексатора продолжает работу с той же базой.
 
-## Инкремент: пересчитать затронутую часть {#incremental}
+## Что пересчитывается после правки {#incremental}
 
-При повторной сборке индексатор проверяет изменения по Git, сохранённым метаданным файлов и хешам содержимого. Изменившийся код разбирается заново. Результаты разбора остальных файлов, включая факты и импорты, можно взять из базы для нового разрешения связей.
+При повторной сборке SymbolTrail ищет изменения по Git, сведениям о файлах и контрольным суммам их содержимого. Изменившиеся файлы он разбирает заново. Для остальных берёт результаты разбора из базы.
 
-<figure class="st-how-diagram st-how-panel" aria-label="Изменённый a.js разбирается заново, синтаксис его неизменённого потребителя b.js берётся из кэша; связи обоих файлов пересчитываются">
+<figure class="st-how-diagram st-how-panel" aria-label="SymbolTrail заново разбирает изменившийся b.js и берёт прежний результат разбора a.js, чтобы обновить связи">
   <div class="st-how-branch">
     <div class="st-how-stack">
-      <div class="st-how-file-row"><code>a.js</code><span>Код изменился</span><strong>Новый разбор</strong></div>
-      <div class="st-how-file-row"><code>b.js</code><span>Использует код из a.js</span><strong>Синтаксис из кэша</strong></div>
+      <div class="st-how-file-row"><code>b.js</code><span>Функцию bar изменили</span><strong>Новый разбор</strong></div>
+      <div class="st-how-file-row"><code>a.js</code><span>Вызывает bar</span><strong>Прежний разбор</strong></div>
     </div>
     <span class="st-how-arrow" aria-hidden="true">→</span>
     <div class="st-how-result">
       <strong>Обновлённые связи</strong>
-      <p>Перерасчёт затронутых файлов и их потребителей.</p>
+      <p>SymbolTrail проверяет связи в обоих файлах.</p>
       <span class="st-how-result-tail">Публикация в SQLite</span>
     </div>
   </div>
-  <figcaption>Текст b.js остался прежним, но изменение его зависимости может потребовать нового разрешения связей.</figcaption>
+  <figcaption>В <code>b.js</code> заменили <code>return new LocalRunner()</code> на <code>return new RemoteRunner()</code>. При следующей сборке SymbolTrail свяжет вызов <code>bar().run()</code> в <code>a.js</code> с методом <code>RemoteRunner.run()</code>.</figcaption>
 </figure>
 
-Так повторная сборка переиспользует уже выполненную работу. Если данные индекса не изменились, вычислительные пулы можно вовсе не запускать.
+Если изменений для индекса нет, SymbolTrail пропускает разбор и поиск связей.
 
 ## Watch: граф обновляется после сохранения
 
-Режим watch сначала строит индекс, затем следит за исходниками и настройками разрешения путей. Серия сохранений объединяется в очередь, из которой запускаются последовательные обновления.
+Команда `npm run filegraph:watch` приводит индекс в актуальное состояние и продолжает следить за исходниками и настройками путей.
 
 <figure class="st-how-diagram" aria-label="Цикл watch: сохранить файл, объединить события, выполнить инкрементальную сборку, опубликовать изменения">
   <ol class="st-how-flow st-how-flow-four" role="list">
