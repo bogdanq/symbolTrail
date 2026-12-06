@@ -6,28 +6,45 @@ MCP-сервер SymbolTrail предоставляет **7 инструмент
 
 ## Перед подключением
 
-1. Установите зависимости в исходном репозитории SymbolTrail (`npm install:all`).
-2. [Соберите индекс проекта](/getting-started).
+Установите npm-пакет или запустите `npm run install:all` в корне репозитория SymbolTrail. Для запросов MCP нужен [индекс проекта](/getting-started). Его можно собрать после настройки клиента.
 
 > 💡 **Важно:** MCP-сервер только _читает_ подготовленную базу данных. Он не запускает и не управляет процессом индексации.
 
 ## Настройка через установщик {#setup}
 
-Самый простой способ интеграции, из корня репозитория SymbolTrail выполните:
+После установки пакета `setup` можно запустить из любой папки. Передайте абсолютный путь к проекту, где нужно настроить MCP. Для запуска из исходников выполните `npm run setup` в корне репозитория SymbolTrail.
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail setup --project /absolute/path/to/project --agent cursor
+```
+
+```sh [Из репозитория]
 npm run setup -- --project path/to/project --agent cursor
 ```
 
-**Что сделает установщик:**
+:::
 
-1. Добавит MCP-сервер с именем `SymbolTrail` в конфигурацию вашего агента.
-2. Скопирует в ваш проект навыки `graph-orchestrator`, `graph-bugfix` и `symboltrail-help` с [инструкциями для агента](#навыки-агента).
-3. Исходники SymbolTrail при этом останутся в своём каталоге.
+Установщик добавит сервер `SymbolTrail` в настройки агента и скопирует в проект `graph-orchestrator`, `graph-bugfix` и `symboltrail-help`. Эти файлы содержат [инструкции для агента](#навыки-агента).
+
+В npm-версии установщик также создаёт `~/.SymbolTrail/index-roots.json`, если его ещё нет. Чтобы хранить индексы в другой папке, укажите её в [`SYMBOLTRAIL_HOME`](/indexing#каталог-данных).
 
 ### Интеграция с OpenSpec
 
-Установщик также копирует файлы OpenSpec из каталога `openspec` репозитория SymbolTrail в папку `openspec` целевого проекта:
+С флагом `--openspec` установщик копирует конфигурацию и шаблоны в папку `openspec` вашего проекта.
+
+::: code-group
+
+```sh [npm-пакет]
+symboltrail setup --project /absolute/path/to/project --agent cursor --openspec
+```
+
+```sh [Из репозитория]
+npm run setup -- --project path/to/project --agent cursor --openspec
+```
+
+:::
 
 - `config.yaml` с выбранной схемой `graph-spec`.
 - `schemas/graph-spec/` с YAML-схемой и шаблонами: `proposal`, `impact`, `specs`, `design` и `tasks`.
@@ -42,9 +59,17 @@ npm run setup -- --project path/to/project --agent cursor
 
 Установщик поддерживает `cursor`, `codex` и `gigacode`. Чтобы настроить несколько клиентов сразу, перечислите их через запятую:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail setup --project /absolute/path/to/project --agent cursor,codex,gigacode
+```
+
+```sh [Из репозитория]
 npm run setup -- --project path/to/project --agent cursor,codex,gigacode
 ```
+
+:::
 
 Установщик записывает конфигурацию MCP и копирует навыки в следующие места целевого проекта.
 
@@ -56,40 +81,73 @@ npm run setup -- --project path/to/project --agent cursor,codex,gigacode
 
 В GigaCode CLI сервер `SymbolTrail` добавляется в секцию `mcpServers` проектного файла настроек. [Документация GigaCode CLI по MCP](https://gitverse.ru/docs/ai/ai-assistant-gigacode/gigacode-cli/mcp).
 
-Параметр `--skills-dir <путь>` меняет каталог назначения навыков. Укажите путь относительно корня целевого проекта. Полную справку выводит `npm run setup -- --help`.
+Параметр `--skills-dir <путь>` меняет каталог назначения навыков. Укажите путь относительно корня целевого проекта. Остальные параметры есть в справке.
+
+::: code-group
+
+```sh [npm-пакет]
+symboltrail setup --help
+```
+
+```sh [Из репозитория]
+npm run setup -- --help
+```
+
+:::
 
 ::: tip После установки
 Перезапустите редактор или сессию агента.
-Если вы переместите исходный репозиторий SymbolTrail, повторите команду `setup`: конфигурация содержит жесткие пути к серверу и его зависимостям.
+После переноса установки SymbolTrail повторите `setup`, чтобы обновить пути в конфигурации клиента.
 :::
 
 ## Ручной запуск
 
-Если вы предпочитаете управлять конфигурацией вручную или ваш JSON-клиент поддерживает параметр `cwd`, запустите stdio-сервер из репозитория инструмента:
+::: code-group
 
-```sh
+```sh [npm-пакет]
+symboltrail mcp
+```
+
+```sh [Из репозитория]
 npm run mcp
 ```
 
-Используйте следующую конфигурацию для клиента, **заменив все пути на абсолютные** к исходникам инструмента (после `npm run setup` они должны подставиться автоматически):
+:::
 
-```json
+При ручной настройке выберите конфигурацию для своей установки. Если редактор ищет команды в другом `PATH`, впишите абсолютный путь к `symboltrail`. Если запускаете сервер из исходников, подставьте абсолютные пути к файлам SymbolTrail.
+
+::: code-group
+
+```json [npm-пакет]
+{
+  "mcpServers": {
+    "SymbolTrail": {
+      "command": "symboltrail",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+```json [Из репозитория]
 {
   "mcpServers": {
     "SymbolTrail": {
       "command": "node",
       "args": [
         "--import",
-        "file://path/to/symboltrail-source/node_modules/tsx/dist/loader.mjs",
-        "path/to/symboltrail-source/src/mcp-graph/index.ts"
+        "file:///absolute/path/to/symboltrail-source/node_modules/tsx/dist/loader.mjs",
+        "/absolute/path/to/symboltrail-source/src/mcp-graph/index.ts"
       ],
-      "cwd": "path/to/symboltrail-source"
+      "cwd": "/absolute/path/to/symboltrail-source"
     }
   }
 }
 ```
 
-> **Выбор индекса:** Чтобы сервер использовал конкретный индекс, передайте переменную окружения `FILEGRAPH_SET` в настройках клиента. Без неё сервер по умолчанию использует `active` индекс из каталога `.SymbolTrail`.
+:::
+
+Сервер берёт индекс из поля `active` в [`index-roots.json`](/indexing#каталог-данных). Чтобы выбрать другой, задайте `FILEGRAPH_SET` в настройках MCP-клиента.
 
 ## Проверка подключения
 
@@ -110,4 +168,4 @@ _(Замените `foo` на реальное имя из вашего прое
 - `graph-bugfix` помогает найти причину ошибки, внести запрошенное исправление и проверить его.
 - `symboltrail-help` объясняет установку, подключение MCP, настройку индекса и доступные команды.
 
-Чтобы связи в графе всегда были актуальными, держите включённым режим автоматического обновления [watch](/indexing#автоматическое-обновление).
+Чтобы связи в графе всегда были актуальными, держите включённым режим автоматического обновления [watch](/indexing#автоматическое-обновление-watch).

@@ -47,8 +47,8 @@ export default defineConfig({
     socialLinks: [
       {
         icon: "github",
-        link: "https://github.com/example/symboltrail",
-        ariaLabel: "GitHub — временная ссылка на репозиторий",
+        link: "https://github.com/bogdanq/symbolTrailCore",
+        ariaLabel: "GitHub — symbolTrailCore",
       },
     ],
     sidebar: [

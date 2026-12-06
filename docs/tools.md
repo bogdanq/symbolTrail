@@ -4,13 +4,25 @@
 
 ## Общий формат запросов
 
-Все инструменты принимают объект с обязательным полем `queries`, содержащим от одного до восьми независимых запросов **одного метода**. Инструменты возвращают текстовую карточку, а не JSON.
+Все инструменты принимают объект с обязательным полем `queries`, содержащим от одного до восьми независимых запросов **одного метода**. Инструменты возвращают текстовую карточку, а не JSON. Тулы можно вызывать из консоли и смотреть их результаты.
 
-```js
+::: code-group
+
+```js [MCP]
 find({
   queries: [{ name: "foo" }, { name: "bar" }],
 });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'find({ queries: [{ name: "foo" }, { name: "bar" }], })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'find({ queries: [{ name: "foo" }, { name: "bar" }], })'
+```
+
+:::
 
 ### Общие параметры
 
@@ -25,11 +37,19 @@ find({
 
 ### Запуск без MCP-клиента
 
-Тот же вызов можно выполнить через CLI:
+Замените `foo` именем из проекта и выполните запрос в терминале. При глобальной установке через npm команда работает из любой папки и читает выбранный индекс из [каталога данных](/indexing#каталог-данных).
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail query 'find({ queries: [{ name: "foo" }] })'
+```
+
+```sh [Из репозитория]
 npm run mcp:cli -- 'find({ queries: [{ name: "foo" }] })'
 ```
+
+:::
 
 <figure class="st-figure">
   <img src="/images/find.png" alt="Результат поиска foo через npm run mcp:cli: найденные объявления, сгруппированные по репозиториям и файлам." width="1844" height="1118" loading="lazy" decoding="async" />
@@ -39,11 +59,27 @@ npm run mcp:cli -- 'find({ queries: [{ name: "foo" }] })'
 
 **Найдите точку входа для исследования** — по имени, позиции, фразе, ключу задачи или полному SHA коммита.
 
-```js
+::: code-group
+
+```js [MCP]
 find({ queries: [{ name: "foo" }] });
 find({ queries: [{ file: "a.js", line: 3, column: 1 }] });
 find({ queries: [{ q: "parse configuration file:src/ lang:ts" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'find({ queries: [{ name: "foo" }] })'
+symboltrail query 'find({ queries: [{ file: "a.js", line: 3, column: 1 }] })'
+symboltrail query 'find({ queries: [{ q: "parse configuration file:src/ lang:ts" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'find({ queries: [{ name: "foo" }] })'
+npm run mcp:cli -- 'find({ queries: [{ file: "a.js", line: 3, column: 1 }] })'
+npm run mcp:cli -- 'find({ queries: [{ q: "parse configuration file:src/ lang:ts" }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -56,15 +92,27 @@ find({ queries: [{ q: "parse configuration file:src/ lang:ts" }] });
 - Если подходит только одно объявление, `find` может сразу открыть карточку его потребителей
 - `raw: true` показывает исходные совпадения без автоматического открытия и свёртки
 - Поиск по `q` **исключает** файлы с меткой `test`; поиск по `name` **включает** тестовые места
-- Для семантического поиска по `q` нужны [векторы](/indexing#векторы-для-поиска)
+- Для семантического поиска по `q` нужны [векторы](/indexing#векторы-для-семантического-поиска)
 
 ## callers
 
 **Покажите потребителей объявления** — вызовы, другие роли использования и тестовые места (при наличии данных).
 
-```js
+::: code-group
+
+```js [MCP]
 callers({ queries: [{ file: "a.js", symbol: "foo" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'callers({ queries: [{ file: "a.js", symbol: "foo" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'callers({ queries: [{ file: "a.js", symbol: "foo" }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -80,9 +128,21 @@ callers({ queries: [{ file: "a.js", symbol: "foo" }] });
 
 **Посмотрите, что вызывается внутри объявления** и какие определения удалось связать с вызовами.
 
-```js
+::: code-group
+
+```js [MCP]
 callees({ queries: [{ file: "a.js", symbol: "foo" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'callees({ queries: [{ file: "a.js", symbol: "foo" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'callees({ queries: [{ file: "a.js", symbol: "foo" }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -99,10 +159,24 @@ callees({ queries: [{ file: "a.js", symbol: "foo" }] });
 
 **Получите обзор папки** или найдите область по фразе.
 
-```js
+::: code-group
+
+```js [MCP]
 map({ queries: [{ prefix: "src" }] });
 map({ queries: [{ q: "configuration loading" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'map({ queries: [{ prefix: "src" }] })'
+symboltrail query 'map({ queries: [{ q: "configuration loading" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'map({ queries: [{ prefix: "src" }] })'
+npm run mcp:cli -- 'map({ queries: [{ q: "configuration loading" }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -119,9 +193,21 @@ map({ queries: [{ q: "configuration loading" }] });
 
 **Сопоставьте текущий `git diff HEAD`** с внешними потребителями изменённых или удалённых объявлений.
 
-```js
+::: code-group
+
+```js [MCP]
 review({ queries: [{ files: ["a.js", "b.js"] }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'review({ queries: [{ files: ["a.js", "b.js"] }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'review({ queries: [{ files: ["a.js", "b.js"] }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -140,11 +226,27 @@ review({ queries: [{ files: ["a.js", "b.js"] }] });
 
 **Найдите циклы импортов** на уровне файлов или репозиториев.
 
-```js
+::: code-group
+
+```js [MCP]
 cycles({ queries: [{}] });
 cycles({ queries: [{ file: "a.js" }] });
 cycles({ queries: [{ scope: "repo" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'cycles({ queries: [{}] })'
+symboltrail query 'cycles({ queries: [{ file: "a.js" }] })'
+symboltrail query 'cycles({ queries: [{ scope: "repo" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'cycles({ queries: [{}] })'
+npm run mcp:cli -- 'cycles({ queries: [{ file: "a.js" }] })'
+npm run mcp:cli -- 'cycles({ queries: [{ scope: "repo" }] })'
+```
+
+:::
 
 **Параметры:**
 
@@ -159,16 +261,31 @@ cycles({ queries: [{ scope: "repo" }] });
 
 ## dead
 
-**Найдите кандидатов на неиспользуемые объявления** или проверьте отдельный символ.
+Найдите кандидатов на неиспользуемый код в файле или папке.
 
-```js
-dead({ queries: [{}] });
-dead({ queries: [{ file: "a.js", symbol: "foo" }] });
+::: code-group
+
+```js [MCP]
+dead({ queries: [{ src: "src" }] });
+dead({ queries: [{ src: "a.js" }] });
 ```
+
+```sh [npm-пакет]
+symboltrail query 'dead({ queries: [{ src: "src" }] })'
+symboltrail query 'dead({ queries: [{ src: "a.js" }] })'
+```
+
+```sh [Из репозитория]
+npm run mcp:cli -- 'dead({ queries: [{ src: "src" }] })'
+npm run mcp:cli -- 'dead({ queries: [{ src: "a.js" }] })'
+```
+
+:::
 
 **Параметры:**
 
-- Все необязательные: `file`, `symbol`, `repo`, `more`
+- Обязательный: `src` (путь к индексированному файлу или папке)
+- Необязательные: `repo`, `more`
 
 **Особенности:**
 

@@ -4,11 +4,19 @@
 
 ## Разовая сборка
 
-Запустите индексацию из корня репозитория SymbolTrail:
+Команда без путей читает корни из `index-roots.json`. Если установили пакет глобально, запустите команду из любой папки. Для запуска из исходников откройте терминал в корне репозитория SymbolTrail.
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail index
+```
+
+```sh [Из репозитория]
 npm run filegraph
 ```
+
+:::
 
 <figure class="st-figure">
   <img src="/images/cli.png" alt="Результат запуска npm run filegraph: этапы индексации, количество файлов, фактов и связей и общее время сборки." width="1468" height="638" loading="lazy" decoding="async" />
@@ -26,9 +34,17 @@ npm run filegraph
 
 Для постоянной синхронизации запустите режим наблюдения:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail watch
+```
+
+```sh [Из репозитория]
 npm run filegraph:watch
 ```
+
+:::
 
 1.  Сначала строится полный индекс.
 2.  Затем система следит за изменениями в исходниках и настройках путей.
@@ -52,20 +68,41 @@ npm run filegraph:watch
 
 Запуск в режиме `affinity` с ориентиром 2000 файлов на одну TS-сессию:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+FILEGRAPH_TSC_SCHEDULE=affinity \
+FILEGRAPH_TSC_FILES_PER_SESSION=2000 \
+symboltrail index
+```
+
+```sh [Из репозитория]
 FILEGRAPH_TSC_SCHEDULE=affinity \
 FILEGRAPH_TSC_FILES_PER_SESSION=2000 \
 npm run filegraph
 ```
 
+:::
+
 Пример: до восьми потоков парсера, до четырёх TS-исполнителей и до четырёх Git-команд:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+FILEGRAPH_JOBS=8 \
+FILEGRAPH_TSC_JOBS=4 \
+FILEGRAPH_GIT_JOBS=4 \
+symboltrail index --blame
+```
+
+```sh [Из репозитория]
 FILEGRAPH_JOBS=8 \
 FILEGRAPH_TSC_JOBS=4 \
 FILEGRAPH_GIT_JOBS=4 \
 npm run filegraph -- --blame
 ```
+
+:::
 
 Лимиты задают число параллельных исполнителей без привязки к конкретным ядрам. Полная загрузка CPU зависит от количества заданий, диска и доступной памяти.
 
@@ -109,7 +146,17 @@ N_RAM = floor((12 - 2 - 3) / 1.5) = 4
 
 Например, чтобы сравнить длительность стадий при выбранных лимитах:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+FILEGRAPH_JOBS=8 \
+FILEGRAPH_TSC_JOBS=4 \
+FILEGRAPH_GIT_JOBS=4 \
+FILEGRAPH_PROFILE=1 \
+symboltrail index --blame
+```
+
+```sh [Из репозитория]
 FILEGRAPH_JOBS=8 \
 FILEGRAPH_TSC_JOBS=4 \
 FILEGRAPH_GIT_JOBS=4 \
@@ -117,11 +164,27 @@ FILEGRAPH_PROFILE=1 \
 npm run filegraph -- --blame
 ```
 
+:::
+
 ### Выбор исходников
 
 `FILEGRAPH_SET`, `FILEGRAPH_REPO` и `FILEGRAPH_ROOTS` выбирают индекс или его корни. `FILEGRAPH_ROOT` задаёт один корень для запуска без каталога индексов; по умолчанию используется текущая папка. Форматы и приоритеты описаны в разделе [«Способы выбора индекса»](#способы-выбора-индекса).
 
-`--blame` и `--vectors` включаются флагами после `--` в команде npm, переменных окружения для них нет. Флаг `--vectors` описан в разделе [о семантическом поиске](#векторы-для-семантического-поиска).
+Флаги передаются команде индексации. В командах `npm run` ставьте разделитель `--` перед флагом.
+
+::: code-group
+
+```sh [npm-пакет]
+symboltrail index --blame
+```
+
+```sh [Из репозитория]
+npm run filegraph -- --blame
+```
+
+:::
+
+У `--vectors` есть [отдельные требования](#векторы-для-семантического-поиска).
 
 ---
 
@@ -129,15 +192,23 @@ npm run filegraph -- --blame
 
 Вы можете объединить несколько проектов в один индекс одним запуском:
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail index /absolute/path/to/project-a /absolute/path/to/project-b
+```
+
+```sh [Из репозитория]
 npm run filegraph -- path/to/project-a path/to/project-b
 ```
+
+:::
 
 - Проекты попадут в один общий индекс.
 - Имя индекса формируется по первому пути.
 - Имена участников (репозиториев) определяются автоматически. Они должны быть уникальными.
 
-Для тонкой настройки (`alias`, `sourceRoot`, `exposes`) лучше сохранить конфигурацию в файле `.SymbolTrail/index-roots.json` и запускать сборку без явных путей.
+Разрешение импортов можно настроить в [`index-roots.json`](#каталог-данных) через `alias`, `sourceRoot` или `exposes`. Запустите индексацию без путей, чтобы применить эти настройки.
 
 > 💡 В параметре `repo` при запросах нужно указывать именно **имя участника** (из конфига), а не путь на диске или имя базы данных.
 
@@ -145,7 +216,32 @@ npm run filegraph -- path/to/project-a path/to/project-b
 
 ## Выбор индекса
 
-Файл `.SymbolTrail/index-roots.json` управляет списками репозиториев. Он хранит массив `db` (список индексов) и поле `active` (индекс по умолчанию).
+В `index-roots.json` перечислены индексы и их репозитории. Поле `db` содержит список индексов, а `active` задаёт индекс по умолчанию.
+
+### Каталог данных {#каталог-данных}
+
+У npm-пакета файл с корнями лежит в `~/.SymbolTrail/index-roots.json`, а база каждого индекса хранится в `~/.SymbolTrail/db/<имя-индекса>/index.sqlite`.
+
+При запуске из исходников `.SymbolTrail/index-roots.json` и `.SymbolTrail/db/` по умолчанию находятся в репозитории SymbolTrail.
+
+Чтобы открыть уже собранные базы, укажите в `SYMBOLTRAIL_HOME` папку с этими базами и файлом корней. Ту же папку используют индексатор, CLI и UI.
+
+::: code-group
+
+```sh [npm-пакет]
+export SYMBOLTRAIL_HOME=/absolute/path/to/.SymbolTrail
+symboltrail setup --project /absolute/path/to/project --agent codex
+symboltrail query 'cycles({ queries: [{}] })'
+```
+
+```sh [Из репозитория]
+export SYMBOLTRAIL_HOME=/absolute/path/to/.SymbolTrail
+npm run mcp:cli -- 'cycles({ queries: [{}] })'
+```
+
+:::
+
+Установщик npm-пакета сохраняет путь к папке данных в настройках MCP. Если сервер запускается из исходников, задайте `SYMBOLTRAIL_HOME` также в настройках вашего MCP-клиента. Если в папке ещё нет `index-roots.json`, команда `symboltrail setup` создаст файл с путём к проекту и `sourceRoot: "src"`. Чтобы собрать индекс по этому файлу, запустите `symboltrail index` без пути к проекту.
 
 Пример конфигурации:
 
@@ -206,7 +302,7 @@ npm run filegraph -- path/to/project-a path/to/project-b
 
 ### Способы выбора индекса
 
-1.  **Явные пути в команде:** `npm run filegraph -- /path` (игнорирует конфиг).
+1.  **Пути в команде.** Передайте [один или несколько корней](#несколько-корнеи-monorepo) аргументами.
 2.  **Переменная `FILEGRAPH_ROOTS`:** Список путей через разделитель ОС (`:` для macOS/Linux, `;` для Windows).
 3.  **Переменная `FILEGRAPH_REPO`:** Выбирает существующий набор по имени индекса или участника.
 4.  **Переменная `FILEGRAPH_SET`:** Выбирает индекс для сборки (без явных корней) и для чтения через MCP/CLI.
@@ -214,15 +310,31 @@ npm run filegraph -- path/to/project-a path/to/project-b
 
 Если каталог индексов отсутствует, `FILEGRAPH_ROOT` задаёт один путь к проекту. Без этой переменной используется текущая папка. Относительные пути считаются от рабочей папки; явные аргументы-пути и `FILEGRAPH_ROOTS` имеют приоритет.
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+FILEGRAPH_ROOTS="/absolute/path/to/project-a:/absolute/path/to/project-b" symboltrail index
+```
+
+```sh [Из репозитория]
 FILEGRAPH_ROOTS="path/to/project-a:path/to/project-b" npm run filegraph
 ```
 
+:::
+
 **Пример использования (macOS/Linux):**
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+FILEGRAPH_SET=cli symboltrail query 'cycles({ queries: [{}] })'
+```
+
+```sh [Из репозитория]
 FILEGRAPH_SET=cli npm run mcp:cli -- 'cycles({ queries: [{}] })'
 ```
+
+:::
 
 Здесь принудительно выбирается индекс `cli`.
 
@@ -246,7 +358,7 @@ FILEGRAPH_SET=cli npm run mcp:cli -- 'cycles({ queries: [{}] })'
 
 ## Микрофронты и `exposes`
 
-Если публичные пути повторяют структуру папок, достаточно `alias` и `sourceRoot`. Для сложных маппингов укажите `exposes` прямо у репозитория в `.SymbolTrail/index-roots.json`, как в примере выше.
+Если публичные пути повторяют структуру папок, достаточно `alias` и `sourceRoot`. Для сложных маппингов укажите `exposes` прямо у репозитория в `index-roots.json`, как в примере выше.
 
 - Ключ `.` задает импорт самого префикса (`app` в примере), ключ `./C` — импорт `app/C`.
 - Значения считаются от `path`; `sourceRoot` к ним не добавляется.
@@ -289,11 +401,19 @@ const federation = {
 
 ## Проверка настройки
 
-После правки JSON-конфига выполните сборку:
+После правки `index-roots.json` пересоберите индекс, запустив команду без путей к проектам.
 
-```sh
+::: code-group
+
+```sh [npm-пакет]
+symboltrail index
+```
+
+```sh [Из репозитория]
 npm run filegraph
 ```
+
+:::
 
 **Как проверить, что всё работает:**
 
@@ -307,20 +427,7 @@ Watch-режим автоматически пересчитывает связ�
 
 ## Векторы для семантического поиска
 
-Обычная сборка создает только структурный индекс. Для поиска по смыслу (semantic search) нужны векторы.
-
-Добавьте флаг `--vectors`:
-
-```sh
-npm run filegraph -- --vectors
-```
-
-- После структуры модель `Xenova/bge-base-en-v1.5` вычислит векторы для чанков кода.
-- При первом запуске модель скачается автоматически.
-- Требуется опциональная зависимость `sqlite-vec`.
-- Повторный запуск с флагом пересчитает все векторы заново.
-
-Для обычного поиска по именам и навигации векторы не требуются.
+Для поиска по именам достаточно обычного индекса. Флаг `--vectors` добавляет векторы для поиска по смыслу, если в сборке настроен загрузчик модели и доступен `sqlite-vec`. В текущем npm-пакете индексация с этим флагом завершается ошибкой `embed: model is not configured`.
 
 ---
 

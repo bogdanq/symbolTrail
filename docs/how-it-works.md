@@ -23,7 +23,7 @@ import "./.vitepress/theme/components/how-it-works.css";
 
 ## Из исходников в базу {#pipeline}
 
-Команда `npm run filegraph` запускает сборку индекса. SymbolTrail находит файлы JavaScript и TypeScript в выбранных репозиториях.
+При [сборке индекса](/indexing#разовая-сборка) SymbolTrail находит файлы JavaScript и TypeScript в выбранных репозиториях.
 
 <figure class="st-how-diagram" aria-label="Разбор кода, поиск файлов по импортам, семантический анализ и запись в SQLite">
   <ol class="st-how-flow st-how-flow-four" role="list">
@@ -128,7 +128,7 @@ export function foo() {
 
 ## Watch: граф обновляется после сохранения
 
-Команда `npm run filegraph:watch` приводит индекс в актуальное состояние и продолжает следить за исходниками и настройками путей.
+Режим [watch](/indexing#автоматическое-обновление-watch) обновляет индекс и продолжает следить за исходниками и настройками путей.
 
 <figure class="st-how-diagram" aria-label="Цикл watch: сохранить файл, объединить события, выполнить инкрементальную сборку, опубликовать изменения">
   <ol class="st-how-flow st-how-flow-four" role="list">
