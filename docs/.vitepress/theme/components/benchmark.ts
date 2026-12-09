@@ -6,7 +6,7 @@ export interface ComparisonColumn {
 }
 
 export interface ComparisonCell {
-  value: number;
+  value: number | null;
   suffix: string;
   note: string;
 }
@@ -34,7 +34,9 @@ export interface ParserCase {
   files: { path: string; code: string }[];
 }
 
-export function formatMetric(value: number, precision: number): string {
+export function formatMetric(value: number | null, precision: number): string {
+  if (value === null) return "—";
+
   return new Intl.NumberFormat("ru-RU", {
     maximumFractionDigits: precision,
     minimumFractionDigits: precision,

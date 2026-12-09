@@ -189,6 +189,43 @@
             "note": "≈ 63,81 расчётных кредитов"
           }
         }
+      },
+      {
+        "id": "no-mcp",
+        "label": "Без MCP",
+        "note": "Контроль",
+        "cells": {
+          "score": {
+            "value": null,
+            "suffix": "",
+            "note": ""
+          },
+          "input": {
+            "value": 4927110,
+            "suffix": "",
+            "cachedTokens": 4505216,
+            "note": "Без кэша: 421 894"
+          },
+          "output": {
+            "value": 70017,
+            "suffix": ""
+          },
+          "actions": {
+            "value": 89,
+            "suffix": "",
+            "note": "shell: 73 · MCP: 0 · patch: 16"
+          },
+          "minutes": {
+            "value": 27.25095,
+            "suffix": "",
+            "note": ""
+          },
+          "cost": {
+            "value": 1.9944796,
+            "suffix": "",
+            "note": "≈ 49,86 расчётных кредитов"
+          }
+        }
       }
     ]
   },
@@ -384,6 +421,43 @@
                 "value": 0.5576676,
                 "suffix": "",
                 "note": "≈ 13,94 расчётных кредитов"
+              }
+            }
+          },
+          {
+            "id": "no-mcp",
+            "label": "Без MCP",
+            "note": "Контроль",
+            "cells": {
+              "score": {
+                "value": null,
+                "suffix": "",
+                "note": ""
+              },
+              "input": {
+                "value": 814917,
+                "suffix": "",
+                "cachedTokens": 736000,
+                "note": "Без кэша: 78 917"
+              },
+              "output": {
+                "value": 15938,
+                "suffix": ""
+              },
+              "actions": {
+                "value": 15,
+                "suffix": "",
+                "note": "shell: 10 · MCP: 0 · patch: 5"
+              },
+              "minutes": {
+                "value": 5.944716666666666,
+                "suffix": "",
+                "note": ""
+              },
+              "cost": {
+                "value": 0.390814,
+                "suffix": "",
+                "note": "≈ 9,77 расчётных кредитов"
               }
             }
           }
@@ -583,6 +657,43 @@
                 "note": "≈ 10,64 расчётных кредитов"
               }
             }
+          },
+          {
+            "id": "no-mcp",
+            "label": "Без MCP",
+            "note": "Контроль",
+            "cells": {
+              "score": {
+                "value": null,
+                "suffix": "",
+                "note": ""
+              },
+              "input": {
+                "value": 405060,
+                "suffix": "",
+                "cachedTokens": 366336,
+                "note": "Без кэша: 38 724"
+              },
+              "output": {
+                "value": 10577,
+                "suffix": ""
+              },
+              "actions": {
+                "value": 13,
+                "suffix": "",
+                "note": "shell: 8 · MCP: 0 · patch: 5"
+              },
+              "minutes": {
+                "value": 3.90985,
+                "suffix": "",
+                "note": ""
+              },
+              "cost": {
+                "value": 0.2198516,
+                "suffix": "",
+                "note": "≈ 5,50 расчётных кредитов"
+              }
+            }
           }
         ]
       }
@@ -778,6 +889,43 @@
                 "value": 0.4767568,
                 "suffix": "",
                 "note": "≈ 11,92 расчётных кредитов"
+              }
+            }
+          },
+          {
+            "id": "no-mcp",
+            "label": "Без MCP",
+            "note": "Контроль",
+            "cells": {
+              "score": {
+                "value": null,
+                "suffix": "",
+                "note": ""
+              },
+              "input": {
+                "value": 1225095,
+                "suffix": "",
+                "cachedTokens": 1113600,
+                "note": "Без кэша: 111 495"
+              },
+              "output": {
+                "value": 6294,
+                "suffix": ""
+              },
+              "actions": {
+                "value": 19,
+                "suffix": "",
+                "note": "shell: 19 · MCP: 0 · patch: 0"
+              },
+              "minutes": {
+                "value": 2.80445,
+                "suffix": "",
+                "note": ""
+              },
+              "cost": {
+                "value": 0.39729,
+                "suffix": "",
+                "note": "≈ 9,93 расчётных кредитов"
               }
             }
           }
@@ -977,6 +1125,43 @@
                 "note": "≈ 14,64 расчётных кредитов"
               }
             }
+          },
+          {
+            "id": "no-mcp",
+            "label": "Без MCP",
+            "note": "Контроль",
+            "cells": {
+              "score": {
+                "value": null,
+                "suffix": "",
+                "note": ""
+              },
+              "input": {
+                "value": 1175017,
+                "suffix": "",
+                "cachedTokens": 1074048,
+                "note": "Без кэша: 100 969"
+              },
+              "output": {
+                "value": 14989,
+                "suffix": ""
+              },
+              "actions": {
+                "value": 19,
+                "suffix": "",
+                "note": "shell: 17 · MCP: 0 · patch: 2"
+              },
+              "minutes": {
+                "value": 5.818133333333333,
+                "suffix": "",
+                "note": ""
+              },
+              "cost": {
+                "value": 0.4592328,
+                "suffix": "",
+                "note": "≈ 11,48 расчётных кредитов"
+              }
+            }
           }
         ]
       }
@@ -1172,6 +1357,43 @@
                 "value": 0.5068804,
                 "suffix": "",
                 "note": "≈ 12,67 расчётных кредитов"
+              }
+            }
+          },
+          {
+            "id": "no-mcp",
+            "label": "Без MCP",
+            "note": "Контроль",
+            "cells": {
+              "score": {
+                "value": null,
+                "suffix": "",
+                "note": ""
+              },
+              "input": {
+                "value": 1307021,
+                "suffix": "",
+                "cachedTokens": 1215232,
+                "note": "Без кэша: 91 789"
+              },
+              "output": {
+                "value": 22219,
+                "suffix": ""
+              },
+              "actions": {
+                "value": 23,
+                "suffix": "",
+                "note": "shell: 19 · MCP: 0 · patch: 4"
+              },
+              "minutes": {
+                "value": 8.7738,
+                "suffix": "",
+                "note": ""
+              },
+              "cost": {
+                "value": 0.5272912,
+                "suffix": "",
+                "note": "≈ 13,18 расчётных кредитов"
               }
             }
           }

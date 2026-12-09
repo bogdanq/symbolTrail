@@ -10,9 +10,9 @@ const bestValues = computed(
   () =>
     new Map(
       props.table.columns.map((column) => {
-        const values = props.table.rows.map(
-          (row) => row.cells[column.key].value,
-        );
+        const values = props.table.rows
+          .map((row) => row.cells[column.key].value)
+          .filter((value) => value !== null);
 
         return [
           column.key,
