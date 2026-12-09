@@ -40,29 +40,29 @@
         "note": "",
         "cells": {
           "input": {
-            "value": 522124,
+            "value": 515577,
             "suffix": "",
-            "cachedTokens": 436736,
+            "cachedTokens": 437376,
             "note": ""
           },
           "output": {
-            "value": 2367,
+            "value": 2580,
             "suffix": ""
           },
           "total": {
-            "value": 524491,
+            "value": 518157,
             "suffix": "",
-            "note": "−19,6%"
+            "note": "+19,8%"
           },
           "actions": {
             "value": 29,
             "suffix": "",
-            "note": "MCP 6 · shell 19 · правка 4"
+            "note": "MCP 7 · shell 18 · правка 4"
           },
           "seconds": {
-            "value": 91.1582,
+            "value": 102.37485,
             "suffix": "",
-            "note": "−9,6%"
+            "note": "+0,1%"
           }
         }
       },
@@ -72,30 +72,30 @@
         "note": "",
         "cells": {
           "input": {
-            "value": 850248,
+            "value": 575368,
             "suffix": "",
-            "cachedTokens": 740864,
+            "cachedTokens": 460032,
             "note": ""
           },
           "output": {
-            "value": 2855,
+            "value": 1878,
             "suffix": "",
             "note": ""
           },
           "total": {
-            "value": 853103,
+            "value": 577246,
             "suffix": "",
-            "note": "+30,7%"
+            "note": "+33,5%"
           },
           "actions": {
-            "value": 29,
+            "value": 18,
             "suffix": "",
-            "note": "MCP 11 · shell 14 · правка 4"
+            "note": "MCP 8 · shell 6 · правка 4"
           },
           "seconds": {
-            "value": 108.5869,
+            "value": 90.31745,
             "suffix": "",
-            "note": "+7,7%"
+            "note": "−11,7%"
           }
         }
       },
@@ -105,30 +105,30 @@
         "note": "",
         "cells": {
           "input": {
-            "value": 502448,
+            "value": 766486,
             "suffix": "",
-            "cachedTokens": 382080,
+            "cachedTokens": 646272,
             "note": ""
           },
           "output": {
-            "value": 2632,
+            "value": 2727,
             "suffix": "",
             "note": ""
           },
           "total": {
-            "value": 505080,
+            "value": 769213,
             "suffix": "",
-            "note": "−22,6%"
+            "note": "+77,9%"
           },
           "actions": {
-            "value": 23,
+            "value": 32,
             "suffix": "",
-            "note": "MCP 4 · shell 15 · правка 4"
+            "note": "MCP 7 · shell 21 · правка 4"
           },
           "seconds": {
-            "value": 90.8599,
+            "value": 105.7388,
             "suffix": "",
-            "note": "−9,9%"
+            "note": "+3,4%"
           }
         }
       },
@@ -138,30 +138,30 @@
         "note": "",
         "cells": {
           "input": {
-            "value": 662357,
+            "value": 1492473,
             "suffix": "",
-            "cachedTokens": 556672,
+            "cachedTokens": 1268224,
             "note": ""
           },
           "output": {
-            "value": 2461,
+            "value": 5575,
             "suffix": "",
             "note": ""
           },
           "total": {
-            "value": 664818,
+            "value": 1498048,
             "suffix": "",
-            "note": "+1,9%"
+            "note": "+246,4%"
           },
           "actions": {
-            "value": 24,
+            "value": 72,
             "suffix": "",
-            "note": "MCP 4 · shell 16 · правка 4"
+            "note": "MCP 41 · shell 27 · правка 4"
           },
           "seconds": {
-            "value": 88.7547,
+            "value": 190.1729,
             "suffix": "",
-            "note": "−12,0%"
+            "note": "+85,9%"
           }
         }
       },
@@ -171,28 +171,28 @@
         "note": "Контроль",
         "cells": {
           "input": {
-            "value": 649764,
+            "value": 429953,
             "suffix": "",
-            "cachedTokens": 514176,
+            "cachedTokens": 353024,
             "note": ""
           },
           "output": {
-            "value": 2804,
+            "value": 2495,
             "suffix": "",
             "note": ""
           },
           "total": {
-            "value": 652568,
+            "value": 432448,
             "suffix": "",
             "note": ""
           },
           "actions": {
-            "value": 25,
+            "value": 22,
             "suffix": "",
-            "note": "MCP 0 · shell 21 · правка 4"
+            "note": "MCP 0 · shell 18 · правка 4"
           },
           "seconds": {
-            "value": 100.87005,
+            "value": 102.3074,
             "suffix": "",
             "note": ""
           }
@@ -210,29 +210,29 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 158596,
+              "value": 119472,
               "suffix": "",
-              "cachedTokens": 126976,
+              "cachedTokens": 100480,
               "note": ""
             },
             "output": {
-              "value": 676,
+              "value": 588,
               "suffix": ""
             },
             "total": {
-              "value": 159272,
+              "value": 120060,
               "suffix": "",
-              "note": "−12,4%"
+              "note": "−6,6%"
             },
             "actions": {
-              "value": 9,
+              "value": 6,
               "suffix": "",
-              "note": "MCP 2 · shell 6 · правка 1"
+              "note": "MCP 1 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 27.0579,
+              "value": 27.35715,
               "suffix": "",
-              "note": "−5,1%"
+              "note": "−13,7%"
             }
           }
         },
@@ -242,30 +242,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 339766,
+              "value": 194032,
               "suffix": "",
-              "cachedTokens": 302336,
+              "cachedTokens": 168832,
               "note": ""
             },
             "output": {
-              "value": 1049,
+              "value": 548,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 340815,
+              "value": 194580,
               "suffix": "",
-              "note": "+87,5%"
+              "note": "+51,3%"
             },
             "actions": {
-              "value": 11,
+              "value": 6,
               "suffix": "",
-              "note": "MCP 3 · shell 7 · правка 1"
+              "note": "MCP 2 · shell 3 · правка 1"
             },
             "seconds": {
-              "value": 37.84515,
+              "value": 28.50665,
               "suffix": "",
-              "note": "+32,8%"
+              "note": "−10,1%"
             }
           }
         },
@@ -275,30 +275,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 119135,
+              "value": 242724,
               "suffix": "",
-              "cachedTokens": 101504,
+              "cachedTokens": 212736,
               "note": ""
             },
             "output": {
-              "value": 626,
+              "value": 718,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 119761,
+              "value": 243442,
               "suffix": "",
-              "note": "−34,1%"
+              "note": "+89,3%"
             },
             "actions": {
-              "value": 5,
+              "value": 11,
               "suffix": "",
-              "note": "MCP 1 · shell 3 · правка 1"
+              "note": "MCP 4 · shell 6 · правка 1"
             },
             "seconds": {
-              "value": 23.00805,
+              "value": 32.39025,
               "suffix": "",
-              "note": "−19,3%"
+              "note": "+2,2%"
             }
           }
         },
@@ -308,30 +308,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 205053,
+              "value": 314294,
               "suffix": "",
-              "cachedTokens": 175488,
+              "cachedTokens": 238464,
               "note": ""
             },
             "output": {
-              "value": 665,
+              "value": 1161,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 205718,
+              "value": 315455,
               "suffix": "",
-              "note": "+13,2%"
+              "note": "+145,3%"
             },
             "actions": {
-              "value": 7,
+              "value": 14,
               "suffix": "",
-              "note": "MCP 1 · shell 5 · правка 1"
+              "note": "MCP 8 · shell 5 · правка 1"
             },
             "seconds": {
-              "value": 24.89665,
+              "value": 41.98715,
               "suffix": "",
-              "note": "−12,6%"
+              "note": "+32,5%"
             }
           }
         },
@@ -341,18 +341,18 @@
           "note": "Контроль",
           "cells": {
             "input": {
-              "value": 181001,
+              "value": 127849,
               "suffix": "",
-              "cachedTokens": 142592,
+              "cachedTokens": 100096,
               "note": ""
             },
             "output": {
-              "value": 781,
+              "value": 759,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 181782,
+              "value": 128608,
               "suffix": "",
               "note": ""
             },
@@ -362,7 +362,7 @@
               "note": "MCP 0 · shell 6 · правка 1"
             },
             "seconds": {
-              "value": 28.50095,
+              "value": 31.6958,
               "suffix": "",
               "note": ""
             }
@@ -379,29 +379,29 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 155755,
+              "value": 153184,
               "suffix": "",
-              "cachedTokens": 134912,
+              "cachedTokens": 136704,
               "note": ""
             },
             "output": {
-              "value": 693,
+              "value": 784,
               "suffix": ""
             },
             "total": {
-              "value": 156448,
+              "value": 153968,
               "suffix": "",
-              "note": "−30,0%"
+              "note": "+13,3%"
             },
             "actions": {
-              "value": 7,
+              "value": 8,
               "suffix": "",
-              "note": "MCP 1 · shell 5 · правка 1"
+              "note": "MCP 1 · shell 6 · правка 1"
             },
             "seconds": {
-              "value": 25.1769,
+              "value": 26.46605,
               "suffix": "",
-              "note": "−19,5%"
+              "note": "−12,1%"
             }
           }
         },
@@ -411,30 +411,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 278219,
+              "value": 165959,
               "suffix": "",
-              "cachedTokens": 245120,
+              "cachedTokens": 132224,
               "note": ""
             },
             "output": {
-              "value": 834,
+              "value": 493,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 279053,
+              "value": 166452,
               "suffix": "",
-              "note": "+24,8%"
+              "note": "+22,5%"
             },
             "actions": {
-              "value": 7,
+              "value": 5,
               "suffix": "",
-              "note": "MCP 4 · shell 2 · правка 1"
+              "note": "MCP 2 · shell 2 · правка 1"
             },
             "seconds": {
-              "value": 31.5153,
+              "value": 22.78955,
               "suffix": "",
-              "note": "+0,7%"
+              "note": "−24,3%"
             }
           }
         },
@@ -444,30 +444,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 171074,
+              "value": 247471,
               "suffix": "",
-              "cachedTokens": 129536,
+              "cachedTokens": 203904,
               "note": ""
             },
             "output": {
-              "value": 893,
+              "value": 969,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 171967,
+              "value": 248440,
               "suffix": "",
-              "note": "−23,1%"
+              "note": "+82,9%"
             },
             "actions": {
-              "value": 7,
+              "value": 9,
               "suffix": "",
-              "note": "MCP 1 · shell 5 · правка 1"
+              "note": "MCP 1 · shell 7 · правка 1"
             },
             "seconds": {
-              "value": 29.1802,
+              "value": 37.582,
               "suffix": "",
-              "note": "−6,7%"
+              "note": "+24,8%"
             }
           }
         },
@@ -477,30 +477,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 178858,
+              "value": 430090,
               "suffix": "",
-              "cachedTokens": 147968,
+              "cachedTokens": 383872,
               "note": ""
             },
             "output": {
-              "value": 692,
+              "value": 1736,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 179550,
+              "value": 431826,
               "suffix": "",
-              "note": "−19,7%"
+              "note": "+217,8%"
             },
             "actions": {
-              "value": 6,
+              "value": 21,
               "suffix": "",
-              "note": "MCP 1 · shell 4 · правка 1"
+              "note": "MCP 12 · shell 8 · правка 1"
             },
             "seconds": {
-              "value": 23.3092,
+              "value": 55.2596,
               "suffix": "",
-              "note": "−25,5%"
+              "note": "+83,5%"
             }
           }
         },
@@ -510,28 +510,28 @@
           "note": "Контроль",
           "cells": {
             "input": {
-              "value": 222542,
+              "value": 135091,
               "suffix": "",
-              "cachedTokens": 188544,
+              "cachedTokens": 106880,
               "note": ""
             },
             "output": {
-              "value": 1006,
+              "value": 775,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 223548,
+              "value": 135866,
               "suffix": "",
               "note": ""
             },
             "actions": {
-              "value": 7,
+              "value": 6,
               "suffix": "",
-              "note": "MCP 0 · shell 6 · правка 1"
+              "note": "MCP 0 · shell 5 · правка 1"
             },
             "seconds": {
-              "value": 31.2873,
+              "value": 30.11025,
               "suffix": "",
               "note": ""
             }
@@ -548,29 +548,29 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 85305,
+              "value": 123078,
               "suffix": "",
-              "cachedTokens": 65152,
+              "cachedTokens": 93824,
               "note": ""
             },
             "output": {
-              "value": 494,
+              "value": 601,
               "suffix": ""
             },
             "total": {
-              "value": 85799,
+              "value": 123679,
               "suffix": "",
-              "note": "−31,2%"
+              "note": "+49,6%"
             },
             "actions": {
-              "value": 5,
+              "value": 8,
               "suffix": "",
-              "note": "MCP 1 · shell 3 · правка 1"
+              "note": "MCP 3 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 17.83245,
+              "value": 24.11385,
               "suffix": "",
-              "note": "−20,0%"
+              "note": "+11,6%"
             }
           }
         },
@@ -580,30 +580,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 106887,
+              "value": 99132,
               "suffix": "",
-              "cachedTokens": 88704,
+              "cachedTokens": 76928,
               "note": ""
             },
             "output": {
-              "value": 479,
+              "value": 389,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 107366,
+              "value": 99521,
               "suffix": "",
-              "note": "−13,9%"
+              "note": "+20,4%"
             },
             "actions": {
-              "value": 5,
+              "value": 3,
               "suffix": "",
-              "note": "MCP 2 · shell 2 · правка 1"
+              "note": "MCP 2 · shell 0 · правка 1"
             },
             "seconds": {
-              "value": 18.84135,
+              "value": 17.6434,
               "suffix": "",
-              "note": "−15,5%"
+              "note": "−18,4%"
             }
           }
         },
@@ -613,30 +613,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 89148,
+              "value": 121692,
               "suffix": "",
-              "cachedTokens": 76672,
+              "cachedTokens": 98560,
               "note": ""
             },
             "output": {
-              "value": 535,
+              "value": 538,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 89683,
+              "value": 122230,
               "suffix": "",
-              "note": "−28,1%"
+              "note": "+47,9%"
             },
             "actions": {
-              "value": 5,
+              "value": 6,
               "suffix": "",
-              "note": "MCP 1 · shell 3 · правка 1"
+              "note": "MCP 1 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 19.16055,
+              "value": 19.4123,
               "suffix": "",
-              "note": "−14,0%"
+              "note": "−10,2%"
             }
           }
         },
@@ -646,30 +646,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 143292,
+              "value": 398057,
               "suffix": "",
-              "cachedTokens": 124032,
+              "cachedTokens": 347392,
               "note": ""
             },
             "output": {
-              "value": 584,
+              "value": 1336,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 143876,
+              "value": 399393,
               "suffix": "",
-              "note": "+15,3%"
+              "note": "+383,2%"
             },
             "actions": {
-              "value": 6,
+              "value": 18,
               "suffix": "",
-              "note": "MCP 1 · shell 4 · правка 1"
+              "note": "MCP 11 · shell 6 · правка 1"
             },
             "seconds": {
-              "value": 19.37335,
+              "value": 46.22035,
               "suffix": "",
-              "note": "−13,1%"
+              "note": "+113,9%"
             }
           }
         },
@@ -679,28 +679,28 @@
           "note": "Контроль",
           "cells": {
             "input": {
-              "value": 124215,
+              "value": 82136,
               "suffix": "",
-              "cachedTokens": 103808,
+              "cachedTokens": 74752,
               "note": ""
             },
             "output": {
-              "value": 529,
+              "value": 528,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 124744,
+              "value": 82664,
               "suffix": "",
               "note": ""
             },
             "actions": {
-              "value": 6,
+              "value": 5,
               "suffix": "",
-              "note": "MCP 0 · shell 5 · правка 1"
+              "note": "MCP 0 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 22.2908,
+              "value": 21.6125,
               "suffix": "",
               "note": ""
             }
@@ -717,29 +717,29 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 122468,
+              "value": 119843,
               "suffix": "",
-              "cachedTokens": 109696,
+              "cachedTokens": 106368,
               "note": ""
             },
             "output": {
-              "value": 504,
+              "value": 607,
               "suffix": ""
             },
             "total": {
-              "value": 122972,
+              "value": 120450,
               "suffix": "",
-              "note": "+0,4%"
+              "note": "+41,2%"
             },
             "actions": {
-              "value": 8,
+              "value": 7,
               "suffix": "",
-              "note": "MCP 2 · shell 5 · правка 1"
+              "note": "MCP 2 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 21.09095,
+              "value": 24.4378,
               "suffix": "",
-              "note": "+12,2%"
+              "note": "+29,4%"
             }
           }
         },
@@ -749,30 +749,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 125376,
+              "value": 116245,
               "suffix": "",
-              "cachedTokens": 104704,
+              "cachedTokens": 82048,
               "note": ""
             },
             "output": {
-              "value": 493,
+              "value": 448,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 125869,
+              "value": 116693,
               "suffix": "",
-              "note": "+2,8%"
+              "note": "+36,8%"
             },
             "actions": {
-              "value": 6,
+              "value": 4,
               "suffix": "",
-              "note": "MCP 2 · shell 3 · правка 1"
+              "note": "MCP 2 · shell 1 · правка 1"
             },
             "seconds": {
-              "value": 20.3851,
+              "value": 21.37785,
               "suffix": "",
-              "note": "+8,5%"
+              "note": "+13,2%"
             }
           }
         },
@@ -782,20 +782,20 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 123091,
+              "value": 154599,
               "suffix": "",
-              "cachedTokens": 74368,
+              "cachedTokens": 131072,
               "note": ""
             },
             "output": {
-              "value": 578,
+              "value": 502,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 123669,
+              "value": 155101,
               "suffix": "",
-              "note": "+1,0%"
+              "note": "+81,8%"
             },
             "actions": {
               "value": 6,
@@ -803,9 +803,9 @@
               "note": "MCP 1 · shell 4 · правка 1"
             },
             "seconds": {
-              "value": 19.5111,
+              "value": 16.35425,
               "suffix": "",
-              "note": "+3,8%"
+              "note": "−13,4%"
             }
           }
         },
@@ -815,30 +815,30 @@
           "note": "",
           "cells": {
             "input": {
-              "value": 135154,
+              "value": 350032,
               "suffix": "",
-              "cachedTokens": 109184,
+              "cachedTokens": 298496,
               "note": ""
             },
             "output": {
-              "value": 520,
+              "value": 1342,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 135674,
+              "value": 351374,
               "suffix": "",
-              "note": "+10,8%"
+              "note": "+311,9%"
             },
             "actions": {
-              "value": 5,
+              "value": 19,
               "suffix": "",
-              "note": "MCP 1 · shell 3 · правка 1"
+              "note": "MCP 10 · shell 8 · правка 1"
             },
             "seconds": {
-              "value": 21.1755,
+              "value": 46.7058,
               "suffix": "",
-              "note": "+12,7%"
+              "note": "+147,3%"
             }
           }
         },
@@ -848,28 +848,28 @@
           "note": "Контроль",
           "cells": {
             "input": {
-              "value": 122006,
+              "value": 84877,
               "suffix": "",
-              "cachedTokens": 79232,
+              "cachedTokens": 71296,
               "note": ""
             },
             "output": {
-              "value": 488,
+              "value": 433,
               "suffix": "",
               "note": ""
             },
             "total": {
-              "value": 122494,
+              "value": 85310,
               "suffix": "",
               "note": ""
             },
             "actions": {
-              "value": 5,
+              "value": 4,
               "suffix": "",
-              "note": "MCP 0 · shell 4 · правка 1"
+              "note": "MCP 0 · shell 3 · правка 1"
             },
             "seconds": {
-              "value": 18.791,
+              "value": 18.88885,
               "suffix": "",
               "note": ""
             }

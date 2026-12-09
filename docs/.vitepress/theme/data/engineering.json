@@ -50,29 +50,29 @@
             "note": ""
           },
           "input": {
-            "value": 11464944,
+            "value": 4506298,
             "suffix": "",
-            "cachedTokens": 10939557,
-            "note": "Без кэша: 525 387"
+            "cachedTokens": 4106368,
+            "note": "Без кэша: 399 930"
           },
           "output": {
-            "value": 94211,
+            "value": 66797,
             "suffix": ""
           },
           "actions": {
-            "value": 233,
+            "value": 118,
             "suffix": "",
-            "note": "shell: 183 · MCP: 28 · patch: 22"
+            "note": "shell: 85 · MCP: 15 · patch: 18"
           },
           "minutes": {
-            "value": 43.50,
+            "value": 25.847183333333334,
             "suffix": "",
             "note": ""
           },
           "cost": {
-            "value": 3.0868397,
+            "value": 1.8784668,
             "suffix": "",
-            "note": "≈ 77,17 расчётных кредитов · По замерам: $3,21"
+            "note": "≈ 46,96 расчётных кредитов"
           }
         }
       },
@@ -87,30 +87,30 @@
             "note": ""
           },
           "input": {
-            "value": 10401542,
+            "value": 5335749,
             "suffix": "",
-            "cachedTokens": 9927424,
-            "note": "Без кэша: 474 118"
+            "cachedTokens": 4898944,
+            "note": "Без кэша: 436 805"
           },
           "output": {
-            "value": 91380,
+            "value": 64739,
             "suffix": "",
             "note": ""
           },
           "actions": {
-            "value": 213,
+            "value": 114,
             "suffix": "",
-            "note": "shell: 179 · MCP: 21 · patch: 13"
+            "note": "shell: 74 · MCP: 19 · patch: 21"
           },
           "minutes": {
-            "value": 44.397083333333335,
+            "value": 25.970083333333335,
             "suffix": "",
             "note": ""
           },
           "cost": {
-            "value": 2.8547784,
+            "value": 2.0108944,
             "suffix": "",
-            "note": "≈ 71,37 расчётных кредитов"
+            "note": "≈ 50,27 расчётных кредитов"
           }
         }
       },
@@ -125,30 +125,30 @@
             "note": ""
           },
           "input": {
-            "value": 14897355,
+            "value": 6162894,
             "suffix": "",
-            "cachedTokens": 14347136,
-            "note": "Без кэша: 550 219"
+            "cachedTokens": 5677056,
+            "note": "Без кэша: 485 838"
           },
           "output": {
-            "value": 101354,
+            "value": 72248,
             "suffix": "",
             "note": ""
           },
           "actions": {
-            "value": 265,
+            "value": 135,
             "suffix": "",
-            "note": "shell: 226 · MCP: 13 · patch: 26"
+            "note": "shell: 103 · MCP: 15 · patch: 17"
           },
           "minutes": {
-            "value": 48.05275,
+            "value": 28.828833333333332,
             "suffix": "",
             "note": ""
           },
           "cost": {
-            "value": 3.5486916,
+            "value": 2.2618616,
             "suffix": "",
-            "note": "≈ 88,72 расчётных кредитов"
+            "note": "≈ 56,55 расчётных кредитов"
           }
         }
       },
@@ -163,30 +163,30 @@
             "note": ""
           },
           "input": {
-            "value": 13341573,
+            "value": 7122465,
             "suffix": "",
-            "cachedTokens": 12769408,
-            "note": "Без кэша: 572 165"
+            "cachedTokens": 6592000,
+            "note": "Без кэша: 530 465"
           },
           "output": {
-            "value": 97263,
+            "value": 83217,
             "suffix": "",
             "note": ""
           },
           "actions": {
-            "value": 260,
+            "value": 154,
             "suffix": "",
-            "note": "shell: 221 · MCP: 16 · patch: 23"
+            "note": "shell: 87 · MCP: 49 · patch: 18"
           },
           "minutes": {
-            "value": 46.8693,
+            "value": 34.12125,
             "suffix": "",
             "note": ""
           },
           "cost": {
-            "value": 3.3939008,
+            "value": 2.5523,
             "suffix": "",
-            "note": "≈ 84,85 расчётных кредитов"
+            "note": "≈ 63,81 расчётных кредитов"
           }
         }
       }
@@ -247,29 +247,29 @@
                 "note": ""
               },
               "input": {
-                "value": 1749889,
+                "value": 960068,
                 "suffix": "",
-                "cachedTokens": 1643849,
-                "note": "Без кэша: 106 040"
+                "cachedTokens": 870528,
+                "note": "Без кэша: 89 540"
               },
               "output": {
-                "value": 17598,
+                "value": 16919,
                 "suffix": ""
               },
               "actions": {
-                "value": 44,
+                "value": 27,
                 "suffix": "",
-                "note": "shell: 32 · MCP: 4 · patch: 8"
+                "note": "shell: 17 · MCP: 5 · patch: 5"
               },
               "minutes": {
-                "value": 7.037097560975608,
+                "value": 6.311633333333333,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.5524449,
+                "value": 0.4353228,
                 "suffix": "",
-                "note": "≈ 13,81 расчётных кредитов · По замерам: $0,57"
+                "note": "≈ 10,88 расчётных кредитов"
               }
             }
           },
@@ -284,30 +284,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2106963,
+                "value": 990612,
                 "suffix": "",
-                "cachedTokens": 2002816,
-                "note": "Без кэша: 104 147"
+                "cachedTokens": 912768,
+                "note": "Без кэша: 77 844"
               },
               "output": {
-                "value": 17372,
+                "value": 17519,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 47,
+                "value": 22,
                 "suffix": "",
-                "note": "shell: 41 · MCP: 6 · patch: 0"
+                "note": "shell: 13 · MCP: 2 · patch: 7"
               },
               "minutes": {
-                "value": 8.111516666666667,
+                "value": 7.214616666666666,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.5822956,
+                "value": 0.4221548,
                 "suffix": "",
-                "note": "≈ 14,56 расчётных кредитов"
+                "note": "≈ 10,55 расчётных кредитов"
               }
             }
           },
@@ -322,30 +322,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2439992,
+                "value": 1116635,
                 "suffix": "",
-                "cachedTokens": 2326656,
-                "note": "Без кэша: 113 336"
+                "cachedTokens": 1036288,
+                "note": "Без кэша: 80 347"
               },
               "output": {
-                "value": 17490,
+                "value": 13335,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 48,
+                "value": 23,
                 "suffix": "",
-                "note": "shell: 46 · MCP: 2 · patch: 0"
+                "note": "shell: 13 · MCP: 5 · patch: 5"
               },
               "minutes": {
-                "value": 7.304,
+                "value": 5.207366666666666,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.6342376,
+                "value": 0.3976728,
                 "suffix": "",
-                "note": "≈ 15,86 расчётных кредитов"
+                "note": "≈ 9,94 расчётных кредитов"
               }
             }
           },
@@ -360,30 +360,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2543626,
+                "value": 1651002,
                 "suffix": "",
-                "cachedTokens": 2426240,
-                "note": "Без кэша: 117 386"
+                "cachedTokens": 1542656,
+                "note": "Без кэша: 108 346"
               },
               "output": {
-                "value": 20600,
+                "value": 18671,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 53,
+                "value": 40,
                 "suffix": "",
-                "note": "shell: 44 · MCP: 3 · patch: 6"
+                "note": "shell: 15 · MCP: 20 · patch: 5"
               },
               "minutes": {
-                "value": 9.204366666666667,
+                "value": 8.3411,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.683396,
+                "value": 0.5576676,
                 "suffix": "",
-                "note": "≈ 17,08 расчётных кредитов"
+                "note": "≈ 13,94 расчётных кредитов"
               }
             }
           }
@@ -444,29 +444,29 @@
                 "note": ""
               },
               "input": {
-                "value": 1065021,
+                "value": 460339,
                 "suffix": "",
-                "cachedTokens": 984756,
-                "note": "Без кэша: 80 265"
+                "cachedTokens": 417152,
+                "note": "Без кэша: 43 187"
               },
               "output": {
-                "value": 13669,
+                "value": 13992,
                 "suffix": ""
               },
               "actions": {
-                "value": 42,
+                "value": 16,
                 "suffix": "",
-                "note": "shell: 32 · MCP: 5 · patch: 5"
+                "note": "shell: 10 · MCP: 2 · patch: 4"
               },
               "minutes": {
-                "value": 5.405140243902439,
+                "value": 5.08645,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.3956956,
+                "value": 0.2680092,
                 "suffix": "",
-                "note": "≈ 9,89 расчётных кредитов · По замерам: $0,41"
+                "note": "≈ 6,70 расчётных кредитов"
               }
             }
           },
@@ -481,30 +481,30 @@
                 "note": ""
               },
               "input": {
-                "value": 959584,
+                "value": 654325,
                 "suffix": "",
-                "cachedTokens": 896512,
-                "note": "Без кэша: 63 072"
+                "cachedTokens": 595200,
+                "note": "Без кэша: 59 125"
               },
               "output": {
-                "value": 13883,
+                "value": 11380,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 34,
+                "value": 20,
                 "suffix": "",
-                "note": "shell: 28 · MCP: 2 · patch: 4"
+                "note": "shell: 11 · MCP: 4 · patch: 5"
               },
               "minutes": {
-                "value": 6.116216666666666,
+                "value": 4.435233333333334,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.3546252,
+                "value": 0.29157,
                 "suffix": "",
-                "note": "≈ 8,87 расчётных кредитов"
+                "note": "≈ 7,29 расчётных кредитов"
               }
             }
           },
@@ -519,30 +519,30 @@
                 "note": ""
               },
               "input": {
-                "value": 1908478,
+                "value": 684132,
                 "suffix": "",
-                "cachedTokens": 1822464,
-                "note": "Без кэша: 86 014"
+                "cachedTokens": 619520,
+                "note": "Без кэша: 64 612"
               },
               "output": {
-                "value": 16858,
+                "value": 10246,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 43,
+                "value": 18,
                 "suffix": "",
-                "note": "shell: 36 · MCP: 2 · patch: 5"
+                "note": "shell: 12 · MCP: 2 · patch: 4"
               },
               "minutes": {
-                "value": 7.3086,
+                "value": 4.039983333333334,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.5228544,
+                "value": 0.293636,
                 "suffix": "",
-                "note": "≈ 13,07 расчётных кредитов"
+                "note": "≈ 7,34 расчётных кредитов"
               }
             }
           },
@@ -557,30 +557,30 @@
                 "note": ""
               },
               "input": {
-                "value": 1203576,
+                "value": 1051984,
                 "suffix": "",
-                "cachedTokens": 1128960,
-                "note": "Без кэша: 74 616"
+                "cachedTokens": 971008,
+                "note": "Без кэша: 80 976"
               },
               "output": {
-                "value": 15409,
+                "value": 16640,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 35,
+                "value": 27,
                 "suffix": "",
-                "note": "shell: 27 · MCP: 4 · patch: 4"
+                "note": "shell: 11 · MCP: 11 · patch: 5"
               },
               "minutes": {
-                "value": 6.6363,
+                "value": 6.672783333333333,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.416218,
+                "value": 0.4254528,
                 "suffix": "",
-                "note": "≈ 10,41 расчётных кредитов"
+                "note": "≈ 10,64 расчётных кредитов"
               }
             }
           }
@@ -641,29 +641,29 @@
                 "note": ""
               },
               "input": {
-                "value": 1684142,
+                "value": 762121,
                 "suffix": "",
-                "cachedTokens": 1578149,
-                "note": "Без кэша: 105 993"
+                "cachedTokens": 666112,
+                "note": "Без кэша: 96 009"
               },
               "output": {
-                "value": 11425,
+                "value": 6158,
                 "suffix": ""
               },
               "actions": {
-                "value": 32,
+                "value": 21,
                 "suffix": "",
-                "note": "shell: 30 · MCP: 2 · patch: 0"
+                "note": "shell: 19 · MCP: 2 · patch: 0"
               },
               "minutes": {
-                "value": 5.23932743902439,
+                "value": 2.71285,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.4840509,
+                "value": 0.3202092,
                 "suffix": "",
-                "note": "≈ 12,10 расчётных кредитов · По замерам: $0,50"
+                "note": "≈ 8,01 расчётных кредитов"
               }
             }
           },
@@ -678,30 +678,30 @@
                 "note": ""
               },
               "input": {
-                "value": 1514605,
+                "value": 1038671,
                 "suffix": "",
-                "cachedTokens": 1410304,
-                "note": "Без кэша: 104 301"
+                "cachedTokens": 913920,
+                "note": "Без кэша: 124 751"
               },
               "output": {
-                "value": 12055,
+                "value": 5889,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 34,
+                "value": 25,
                 "suffix": "",
-                "note": "shell: 29 · MCP: 4 · patch: 1"
+                "note": "shell: 18 · MCP: 7 · patch: 0"
               },
               "minutes": {
-                "value": 5.552866666666667,
+                "value": 2.6821166666666665,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.4701824,
+                "value": 0.399784,
                 "suffix": "",
-                "note": "≈ 11,75 расчётных кредитов"
+                "note": "≈ 9,99 расчётных кредитов"
               }
             }
           },
@@ -716,30 +716,30 @@
                 "note": ""
               },
               "input": {
-                "value": 3390580,
+                "value": 1435511,
                 "suffix": "",
-                "cachedTokens": 3256960,
-                "note": "Без кэша: 133 620"
+                "cachedTokens": 1293952,
+                "note": "Без кэша: 141 559"
               },
               "output": {
-                "value": 14367,
+                "value": 6315,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 45,
+                "value": 37,
                 "suffix": "",
-                "note": "shell: 41 · MCP: 4 · patch: 0"
+                "note": "shell: 32 · MCP: 5 · patch: 0"
               },
               "minutes": {
-                "value": 6.936283333333333,
+                "value": 2.89935,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.736606,
+                "value": 0.4756632,
                 "suffix": "",
-                "note": "≈ 18,42 расчётных кредитов"
+                "note": "≈ 11,89 расчётных кредитов"
               }
             }
           },
@@ -754,30 +754,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2255601,
+                "value": 1546279,
                 "suffix": "",
-                "cachedTokens": 2123392,
-                "note": "Без кэша: 132 209"
+                "cachedTokens": 1413248,
+                "note": "Без кэша: 133 031"
               },
               "output": {
-                "value": 12222,
+                "value": 6937,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 42,
+                "value": 38,
                 "suffix": "",
-                "note": "shell: 38 · MCP: 3 · patch: 1"
+                "note": "shell: 33 · MCP: 5 · patch: 0"
               },
               "minutes": {
-                "value": 5.9439166666666665,
+                "value": 3.1616166666666667,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.5989772,
+                "value": 0.4767568,
                 "suffix": "",
-                "note": "≈ 14,97 расчётных кредитов"
+                "note": "≈ 11,92 расчётных кредитов"
               }
             }
           }
@@ -838,29 +838,29 @@
                 "note": ""
               },
               "input": {
-                "value": 2547745,
+                "value": 920899,
                 "suffix": "",
-                "cachedTokens": 2436929,
-                "note": "Без кэша: 110 816"
+                "cachedTokens": 829312,
+                "note": "Без кэша: 91 587"
               },
               "output": {
-                "value": 19475,
+                "value": 11451,
                 "suffix": ""
               },
               "actions": {
-                "value": 53,
+                "value": 23,
                 "suffix": "",
-                "note": "shell: 38 · MCP: 13 · patch: 2"
+                "note": "shell: 15 · MCP: 4 · patch: 4"
               },
               "minutes": {
-                "value": 8.175435975609757,
+                "value": 4.513683333333334,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.6600749,
+                "value": 0.3806152,
                 "suffix": "",
-                "note": "≈ 16,50 расчётных кредитов · По замерам: $0,69"
+                "note": "≈ 9,52 расчётных кредитов"
               }
             }
           },
@@ -875,30 +875,30 @@
                 "note": ""
               },
               "input": {
-                "value": 1962301,
+                "value": 1371840,
                 "suffix": "",
-                "cachedTokens": 1872896,
-                "note": "Без кэша: 89 405"
+                "cachedTokens": 1279744,
+                "note": "Без кэша: 92 096"
               },
               "output": {
-                "value": 17031,
+                "value": 15285,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 42,
+                "value": 24,
                 "suffix": "",
-                "note": "shell: 38 · MCP: 2 · patch: 2"
+                "note": "shell: 18 · MCP: 2 · patch: 4"
               },
               "minutes": {
-                "value": 7.407266666666667,
+                "value": 5.88505,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.5364096,
+                "value": 0.4650164,
                 "suffix": "",
-                "note": "≈ 13,41 расчётных кредитов"
+                "note": "≈ 11,63 расчётных кредитов"
               }
             }
           },
@@ -913,30 +913,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2451021,
+                "value": 1536459,
                 "suffix": "",
-                "cachedTokens": 2341120,
-                "note": "Без кэша: 109 901"
+                "cachedTokens": 1426048,
+                "note": "Без кэша: 110 411"
               },
               "output": {
-                "value": 20895,
+                "value": 21245,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 63,
+                "value": 23,
                 "suffix": "",
-                "note": "shell: 54 · MCP: 2 · patch: 7"
+                "note": "shell: 19 · MCP: 1 · patch: 3"
               },
               "minutes": {
-                "value": 9.009733333333333,
+                "value": 8.327883333333334,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.662864,
+                "value": 0.5758768,
                 "suffix": "",
-                "note": "≈ 16,57 расчётных кредитов"
+                "note": "≈ 14,40 расчётных кредитов"
               }
             }
           },
@@ -951,30 +951,30 @@
                 "note": ""
               },
               "input": {
-                "value": 2287292,
+                "value": 1516682,
                 "suffix": "",
-                "cachedTokens": 2159616,
-                "note": "Без кэша: 127 676"
+                "cachedTokens": 1403264,
+                "note": "Без кэша: 113 418"
               },
               "output": {
-                "value": 15873,
+                "value": 21838,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 46,
+                "value": 25,
                 "suffix": "",
-                "note": "shell: 43 · MCP: 3 · patch: 0"
+                "note": "shell: 13 · MCP: 7 · patch: 5"
               },
               "minutes": {
-                "value": 6.85425,
+                "value": 8.238283333333333,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.6300436,
+                "value": 0.5855424,
                 "suffix": "",
-                "note": "≈ 15,75 расчётных кредитов"
+                "note": "≈ 14,64 расчётных кредитов"
               }
             }
           }
@@ -1035,29 +1035,29 @@
                 "note": ""
               },
               "input": {
-                "value": 4418147,
+                "value": 1402871,
                 "suffix": "",
-                "cachedTokens": 4295874,
-                "note": "Без кэша: 122 273"
+                "cachedTokens": 1323264,
+                "note": "Без кэша: 79 607"
               },
               "output": {
-                "value": 32044,
+                "value": 18277,
                 "suffix": ""
               },
               "actions": {
-                "value": 62,
+                "value": 31,
                 "suffix": "",
-                "note": "shell: 51 · MCP: 4 · patch: 7"
+                "note": "shell: 24 · MCP: 2 · patch: 5"
               },
               "minutes": {
-                "value": 17.642998780487805,
+                "value": 7.222566666666666,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.9945734,
+                "value": 0.4743104,
                 "suffix": "",
-                "note": "≈ 24,86 расчётных кредитов · По замерам: $1,03"
+                "note": "≈ 11,86 расчётных кредитов"
               }
             }
           },
@@ -1072,30 +1072,30 @@
                 "note": ""
               },
               "input": {
-                "value": 3858089,
+                "value": 1280301,
                 "suffix": "",
-                "cachedTokens": 3744896,
-                "note": "Без кэша: 113 193"
+                "cachedTokens": 1197312,
+                "note": "Без кэша: 82 989"
               },
               "output": {
-                "value": 31039,
+                "value": 14666,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 56,
+                "value": 23,
                 "suffix": "",
-                "note": "shell: 43 · MCP: 7 · patch: 6"
+                "note": "shell: 14 · MCP: 4 · patch: 5"
               },
               "minutes": {
-                "value": 17.209216666666666,
+                "value": 5.753066666666666,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.9112656,
+                "value": 0.4323692,
                 "suffix": "",
-                "note": "≈ 22,78 расчётных кредитов"
+                "note": "≈ 10,81 расчётных кредитов"
               }
             }
           },
@@ -1110,30 +1110,30 @@
                 "note": ""
               },
               "input": {
-                "value": 4707284,
+                "value": 1390157,
                 "suffix": "",
-                "cachedTokens": 4599936,
-                "note": "Без кэша: 107 348"
+                "cachedTokens": 1301248,
+                "note": "Без кэша: 88 909"
               },
               "output": {
-                "value": 31744,
+                "value": 21107,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 66,
+                "value": 34,
                 "suffix": "",
-                "note": "shell: 49 · MCP: 3 · patch: 14"
+                "note": "shell: 27 · MCP: 2 · patch: 5"
               },
               "minutes": {
-                "value": 17.494133333333334,
+                "value": 8.35425,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 0.9921296,
+                "value": 0.5190128,
                 "suffix": "",
-                "note": "≈ 24,80 расчётных кредитов"
+                "note": "≈ 12,98 расчётных кредитов"
               }
             }
           },
@@ -1148,30 +1148,30 @@
                 "note": ""
               },
               "input": {
-                "value": 5051478,
+                "value": 1356518,
                 "suffix": "",
-                "cachedTokens": 4931200,
-                "note": "Без кэша: 120 278"
+                "cachedTokens": 1261824,
+                "note": "Без кэша: 94 694"
               },
               "output": {
-                "value": 33159,
+                "value": 19131,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 84,
+                "value": 24,
                 "suffix": "",
-                "note": "shell: 69 · MCP: 3 · patch: 12"
+                "note": "shell: 15 · MCP: 6 · patch: 3"
               },
               "minutes": {
-                "value": 18.23046666666667,
+                "value": 7.707466666666667,
                 "suffix": "",
                 "note": ""
               },
               "cost": {
-                "value": 1.065266,
+                "value": 0.5068804,
                 "suffix": "",
-                "note": "≈ 26,63 расчётных кредитов"
+                "note": "≈ 12,67 расчётных кредитов"
               }
             }
           }

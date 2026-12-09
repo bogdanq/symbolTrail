@@ -3,6 +3,7 @@ import { computed } from "vue";
 import { useData, withBase } from "vitepress";
 import {
   scenarioFlows,
+  type ContextDirection,
   type ScenarioFlow,
   type ScenarioFlowId,
   type ScenarioTool,
@@ -12,8 +13,10 @@ const props = defineProps<{ scenario: ScenarioFlowId }>();
 const { site } = useData();
 const flow = computed<ScenarioFlow>(() => scenarioFlows[props.scenario]);
 
-function toolLink(tool: ScenarioTool): string {
-  return withBase(`/tools${site.value.cleanUrls ? "" : ".html"}#${tool}`);
+function toolLink(tool: ScenarioTool, direction?: ContextDirection): string {
+  const anchor = tool === "context" && direction ? `context-${direction}` : tool;
+
+  return withBase(`/tools${site.value.cleanUrls ? "" : ".html"}#${anchor}`);
 }
 </script>
 
@@ -52,7 +55,9 @@ function toolLink(tool: ScenarioTool): string {
           <span v-if="step.tools?.length" class="st-flow-tools">
             <template v-for="(tool, toolIndex) in step.tools" :key="tool">
               <span v-if="toolIndex > 0" aria-hidden="true">·</span>
-              <a :href="toolLink(tool)">{{ tool }}</a>
+              <a :href="toolLink(tool, step.contextDirection)">
+                {{ tool === "context" && step.contextDirection ? `context (${step.contextDirection})` : tool }}
+              </a>
             </template>
           </span>
           <span v-if="step.context" class="st-flow-context">

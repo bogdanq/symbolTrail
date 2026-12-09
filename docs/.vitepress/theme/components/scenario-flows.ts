@@ -1,9 +1,12 @@
 export type ScenarioTool =
-  "map" | "find" | "callers" | "callees" | "review" | "dead" | "cycles";
+  "map" | "find" | "context" | "review" | "dead" | "cycles";
+
+export type ContextDirection = "incoming" | "outgoing" | "both";
 
 export type ScenarioStep = {
   title: string;
   tools?: readonly ScenarioTool[];
+  contextDirection?: ContextDirection;
   context?: string;
 };
 
@@ -17,7 +20,11 @@ export const scenarioFlows = {
     title: "Онбординг",
     steps: [
       { title: "Найти основные области", tools: ["map"] },
-      { title: "Проследить сценарий", tools: ["find", "callees"] },
+      {
+        title: "Проследить сценарий",
+        tools: ["find", "context"],
+        contextDirection: "outgoing",
+      },
       { title: "Проверить поведение", context: "Чтение исходников" },
       { title: "Предложить порядок чтения", context: "Вывод агента" },
     ],
@@ -26,7 +33,7 @@ export const scenarioFlows = {
     title: "Объяснить код",
     steps: [
       { title: "Найти объявление", tools: ["find"] },
-      { title: "Собрать связи", tools: ["callers", "callees"] },
+      { title: "Собрать связи", tools: ["context"], contextDirection: "both" },
       { title: "Разобрать логику и ошибки", context: "Чтение исходников" },
       { title: "Объяснить со ссылками", context: "Вывод агента" },
     ],
@@ -34,7 +41,11 @@ export const scenarioFlows = {
   history: {
     title: "Кто менял код",
     steps: [
-      { title: "Найти код и коммиты", tools: ["find", "callers"] },
+      {
+        title: "Найти код и коммиты",
+        tools: ["find", "context"],
+        contextDirection: "incoming",
+      },
       { title: "Уточнить историю", context: "Git, если нужен полный контекст" },
       { title: "Сопоставить изменения", context: "Чтение исходников и диффов" },
       { title: "Объяснить контекст", context: "Вывод агента" },
@@ -44,7 +55,11 @@ export const scenarioFlows = {
     title: "Ревью",
     steps: [
       { title: "Сопоставить дифф и связи", tools: ["review"] },
-      { title: "Уточнить потребителей", tools: ["callers", "callees"] },
+      {
+        title: "Уточнить потребителей",
+        tools: ["context"],
+        contextDirection: "both",
+      },
       { title: "Проверить последствия", context: "Чтение исходников" },
       { title: "Обосновать замечания", context: "Вывод агента" },
     ],
@@ -53,7 +68,11 @@ export const scenarioFlows = {
     title: "Импакт-анализ и blast radius",
     steps: [
       { title: "Найти контракт и область", tools: ["find", "map"] },
-      { title: "Обойти цепочки потребителей", tools: ["callers"] },
+      {
+        title: "Обойти цепочки потребителей",
+        tools: ["context"],
+        contextDirection: "incoming",
+      },
       { title: "Оценить каждую зависимость", context: "Чтение исходников" },
       { title: "Выделить правки и проверки", context: "Вывод агента" },
     ],
@@ -62,7 +81,11 @@ export const scenarioFlows = {
     title: "Диагностика ошибки",
     steps: [
       { title: "Найти проблемное место", tools: ["find"] },
-      { title: "Восстановить путь данных", tools: ["callers", "callees"] },
+      {
+        title: "Восстановить путь данных",
+        tools: ["context"],
+        contextDirection: "both",
+      },
       { title: "Проверить гипотезу", context: "Исходники и воспроизведение" },
       { title: "Предложить регрессию", context: "Вывод агента" },
     ],
@@ -71,7 +94,11 @@ export const scenarioFlows = {
     title: "Написать техническую задачу",
     steps: [
       { title: "Найти текущую реализацию", tools: ["map", "find"] },
-      { title: "Собрать потребителей", tools: ["callers"] },
+      {
+        title: "Собрать потребителей",
+        tools: ["context"],
+        contextDirection: "incoming",
+      },
       { title: "Уточнить требования", context: "Исходники и вопросы" },
       { title: "Составить задачу", context: "Критерии приёмки и проверки" },
     ],
@@ -81,7 +108,8 @@ export const scenarioFlows = {
     steps: [
       {
         title: "Найти контракт и связи",
-        tools: ["find", "callers", "callees"],
+        tools: ["find", "context"],
+        contextDirection: "both",
       },
       { title: "Проверить аргументы и ошибки", context: "Чтение исходников" },
       { title: "Описать новый контракт", context: "Спецификация агента" },
@@ -93,7 +121,8 @@ export const scenarioFlows = {
       { title: "Описать цель изменения", context: "proposal · без MCP" },
       {
         title: "Исследовать код и связи",
-        tools: ["find", "callers", "callees"],
+        tools: ["find", "context"],
+        contextDirection: "both",
         context: "impact.md · чтение исходников",
       },
       { title: "Обогатить спеку", context: "specs · контракт и привязки" },
@@ -103,7 +132,11 @@ export const scenarioFlows = {
   tests: {
     title: "Подобрать и написать тесты",
     steps: [
-      { title: "Найти тестовые места", tools: ["callers", "find"] },
+      {
+        title: "Найти тестовые места",
+        tools: ["context", "find"],
+        contextDirection: "incoming",
+      },
       { title: "Выбрать уровень и случаи", context: "Чтение исходников" },
       { title: "Добавить регрессию", context: "Агент пишет тест" },
       { title: "Запустить и показать итог", context: "Команды проекта" },
@@ -115,7 +148,8 @@ export const scenarioFlows = {
       { title: "Найти границы области", tools: ["map", "find"] },
       {
         title: "Изучить зависимости и API",
-        tools: ["callers", "callees"],
+        tools: ["context"],
+        contextDirection: "both",
       },
       {
         title: "Проверить похожие решения",
@@ -129,7 +163,11 @@ export const scenarioFlows = {
     title: "Найти неиспользуемый код",
     steps: [
       { title: "Собрать кандидатов", tools: ["dead"] },
-      { title: "Проверить найденные связи", tools: ["callers"] },
+      {
+        title: "Проверить найденные связи",
+        tools: ["context"],
+        contextDirection: "incoming",
+      },
       { title: "Проверить входы и динамику", context: "Чтение исходников" },
       { title: "Обосновать кандидатов", context: "Вывод агента" },
     ],

@@ -65,7 +65,7 @@ export function foo() {
 
 В строке с `return` парсер видит два вызова. Он запоминает, где они стоят и что оба находятся в `foo`. Если на одной строке написано `client.run(); cache.run()`, он сохранит и точное место каждого вызова, и имя объекта.
 
-`bar()` легко найти по импорту из `b.js`. Чтобы найти `run()`, SymbolTrail спрашивает TypeScript, что возвращает `bar()`. В карточке `callees` можно увидеть оба вызова из `foo` и перейти к их объявлениям. Если возможных целей несколько, карточка может показать варианты.
+`bar()` легко найти по импорту из `b.js`. Чтобы найти `run()`, SymbolTrail спрашивает TypeScript, что возвращает `bar()`. В карточке `context` с `direction: "outgoing"` можно увидеть оба вызова из `foo` и перейти к их объявлениям. Если возможных целей несколько, карточка может показать варианты.
 
 Можно импортировать `bar` под именем `make` и вызвать `make()`. Парсер сохранит оба имени, и переход всё равно приведёт к `bar` в `b.js`. В JSX он отмечает места, где используются компоненты вроде `<App />`.
 
@@ -144,16 +144,16 @@ export function foo() {
 
 ## Карточки: связи и код по задаче {#cards}
 
-MCP возвращает компактные текстовые карточки. Они объединяют адреса объявлений, роли использований и доступные фрагменты исходников. Например, <code>callers</code> показывает потребителей объявления, а <code>callees</code> раскрывает его исходящие вызовы.
+MCP возвращает компактные текстовые карточки. Они объединяют адреса объявлений, роли использований и доступные фрагменты исходников. Карточка <code>context</code> показывает потребителей объявления, исходящие вызовы или оба блока в зависимости от <code>direction</code>.
 
 <figure class="st-how-diagram st-how-pair" aria-label="Схема карточки: выбранное объявление, цель вызова и фрагмент исходника; преимущества: точные адреса, роли и продолжения">
   <div class="st-how-card-preview">
-    <div class="st-how-card-title"><code>callees</code><span>Схема содержимого карточки</span></div>
+    <div class="st-how-card-title"><code>context · outgoing</code><span>Схема содержимого карточки</span></div>
     <div class="st-how-card-body">
       <div class="st-how-card-line"><span>Объявление</span><code>foo · a.js</code></div>
-      <div class="st-how-card-line"><span>Вызывает</span><code>bar · b.js</code></div>
+      <div class="st-how-card-line"><span>Вызов</span><code>a.js:4:10 call bar · → bar b.js:1</code></div>
       <div class="st-how-code"><code>3 function foo() {<br />4 &nbsp; return bar();<br />5 }</code></div>
-      <div class="st-how-card-line"><span>Ещё данные</span><code>more</code></div>
+      <div class="st-how-card-line"><span>Продолжение</span><code>page context(…)</code></div>
     </div>
   </div>
   <div class="st-how-stack">
