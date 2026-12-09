@@ -1,0 +1,1 @@
+import{_ as a,o as i,c as t,a2 as e}from"./chunks/framework.BFIoSwgX.js";const k=JSON.parse('{"title":"Подключение MCP","description":"","frontmatter":{},"headers":[],"relativePath":"mcp.md","filePath":"mcp.md"}'),l={name:"mcp.md"};function p(n,s,o,d,h,c){return i(),t("div",null,[...s[0]||(s[0]=[e("",40)])])}const g=a(l,[["render",p]]);export{k as __pageData,g as default};
