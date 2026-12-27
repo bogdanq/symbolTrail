@@ -63,38 +63,38 @@
             "note": "60 / 60 по критериям"
           },
           "input": {
-            "value": 7199742,
+            "value": 5414227,
             "suffix": "",
-            "cachedTokens": 6469504,
+            "cachedTokens": 4810593,
             "note": ""
           },
           "uncached": {
-            "value": 730238,
+            "value": 603634,
             "suffix": "",
             "note": ""
           },
           "output": {
-            "value": 75062,
+            "value": 57104,
             "suffix": "",
             "note": ""
           },
           "actions": {
-            "value": 498,
+            "value": 475,
             "suffix": "",
-            "note": "Граф 167 · чтения 273 · поиски 46 · списки файлов 12"
+            "note": "Граф 78 · чтения 320 · поиски 60 · списки файлов 17"
           },
           "usefulness": {
-            "value": 7.6,
+            "value": 8.1,
             "suffix": "/ 10",
             "note": ""
           },
           "repeats": {
-            "value": 74,
+            "value": 316,
             "suffix": "",
             "note": "Совпавших ответов 1"
           },
           "minutes": {
-            "value": 27.645,
+            "value": 26.416666666666668,
             "suffix": "",
             "note": ""
           }
@@ -243,6 +243,54 @@
             "note": ""
           }
         }
+      },
+      {
+        "id": "spannercg",
+        "label": "SpannerCG",
+        "note": "",
+        "cells": {
+          "score": {
+            "value": 9.916666666667,
+            "suffix": "/ 10",
+            "note": "59,5 / 60 по критериям"
+          },
+          "input": {
+            "value": 5087819,
+            "suffix": "",
+            "cachedTokens": 4459865,
+            "note": ""
+          },
+          "uncached": {
+            "value": 627954,
+            "suffix": "",
+            "note": ""
+          },
+          "output": {
+            "value": 56612,
+            "suffix": "",
+            "note": ""
+          },
+          "actions": {
+            "value": 420,
+            "suffix": "",
+            "note": "Граф 27 · чтения 292 · поиски 72 · списки файлов 29"
+          },
+          "usefulness": {
+            "value": 6.7,
+            "suffix": "/ 10",
+            "note": ""
+          },
+          "repeats": {
+            "value": 337,
+            "suffix": "",
+            "note": "Совпавших ответов 2"
+          },
+          "minutes": {
+            "value": 26.074016666666665,
+            "suffix": "",
+            "note": ""
+          }
+        }
       }
     ]
   },
@@ -345,7 +393,7 @@
                 "note": ""
               },
               "minutes": {
-                "value": 2.344726666666666635,
+                "value": 2.4681333333333333,
                 "suffix": "",
                 "note": ""
               }
@@ -494,6 +542,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 9.166666666667,
+                "suffix": "/ 10",
+                "note": "5,5 / 6 по критериям"
+              },
+              "input": {
+                "value": 354975,
+                "suffix": "",
+                "cachedTokens": 306711,
+                "note": ""
+              },
+              "uncached": {
+                "value": 48264,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 6441,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 29,
+                "suffix": "",
+                "note": "Граф 2 · чтения 21 · поиски 5 · списки файлов 1"
+              },
+              "usefulness": {
+                "value": 6.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 15,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.7469333333333332,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -565,25 +661,25 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 591937,
+                "value": 454651,
                 "suffix": "",
-                "cachedTokens": 522880,
+                "cachedTokens": 380428,
                 "note": ""
               },
               "uncached": {
-                "value": 69057,
+                "value": 74223,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 6570,
+                "value": 5755,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 40,
+                "value": 48,
                 "suffix": "",
-                "note": "Граф 15 · чтения 19 · поиски 6"
+                "note": "Граф 7 · чтения 35 · поиски 4 · списки файлов 2"
               },
               "usefulness": {
                 "value": 8.0,
@@ -591,12 +687,12 @@
                 "note": ""
               },
               "repeats": {
-                "value": 12,
+                "value": 28,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 3.0132575,
+                "value": 2.7011,
                 "suffix": "",
                 "note": ""
               }
@@ -745,6 +841,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 439136,
+                "suffix": "",
+                "cachedTokens": 380415,
+                "note": ""
+              },
+              "uncached": {
+                "value": 58721,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 5945,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 41,
+                "suffix": "",
+                "note": "Граф 2 · чтения 29 · поиски 7 · списки файлов 3"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 14,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.47225,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -847,7 +991,7 @@
                 "note": ""
               },
               "minutes": {
-                "value": 2.42656916666666654,
+                "value": 2.5542833333333332,
                 "suffix": "",
                 "note": ""
               }
@@ -996,6 +1140,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 235778,
+                "suffix": "",
+                "cachedTokens": 197022,
+                "note": ""
+              },
+              "uncached": {
+                "value": 38756,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 3641,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 21,
+                "suffix": "",
+                "note": "Граф 2 · чтения 17 · поиски 2"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 10,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.4373833333333335,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -1067,25 +1259,25 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 712296,
+                "value": 489681,
                 "suffix": "",
-                "cachedTokens": 648320,
+                "cachedTokens": 426945,
                 "note": ""
               },
               "uncached": {
-                "value": 63976,
+                "value": 62736,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 6083,
+                "value": 4449,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 41,
+                "value": 39,
                 "suffix": "",
-                "note": "Граф 12 · чтения 28 · поиски 1"
+                "note": "Граф 6 · чтения 29 · поиски 3 · списки файлов 1"
               },
               "usefulness": {
                 "value": 8.0,
@@ -1093,12 +1285,12 @@
                 "note": ""
               },
               "repeats": {
-                "value": 3,
+                "value": 30,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 2.811715,
+                "value": 2.2822833333333334,
                 "suffix": "",
                 "note": ""
               }
@@ -1247,6 +1439,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 460733,
+                "suffix": "",
+                "cachedTokens": 384945,
+                "note": ""
+              },
+              "uncached": {
+                "value": 75788,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 5444,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 30,
+                "suffix": "",
+                "note": "Граф 4 · чтения 21 · поиски 3 · списки файлов 2"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 9,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.1938166666666667,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -1318,38 +1558,38 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 545326,
+                "value": 387868,
                 "suffix": "",
-                "cachedTokens": 436480,
+                "cachedTokens": 337926,
                 "note": ""
               },
               "uncached": {
-                "value": 108846,
+                "value": 49942,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 8104,
+                "value": 6687,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 39,
+                "value": 38,
                 "suffix": "",
-                "note": "Граф 9 · чтения 24 · поиски 6"
+                "note": "Граф 4 · чтения 27 · поиски 6 · списки файлов 1"
               },
               "usefulness": {
-                "value": 6.0,
+                "value": 7.0,
                 "suffix": "/ 10",
                 "note": ""
               },
               "repeats": {
-                "value": 24,
+                "value": 27,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 3.445745,
+                "value": 2.7965833333333334,
                 "suffix": "",
                 "note": ""
               }
@@ -1498,6 +1738,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 511215,
+                "suffix": "",
+                "cachedTokens": 450164,
+                "note": ""
+              },
+              "uncached": {
+                "value": 61051,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 6569,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 40,
+                "suffix": "",
+                "note": "Граф 3 · чтения 23 · поиски 9 · списки файлов 5"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 70,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.6100833333333333,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -1569,38 +1857,38 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 533145,
+                "value": 348473,
                 "suffix": "",
-                "cachedTokens": 487808,
+                "cachedTokens": 305113,
                 "note": ""
               },
               "uncached": {
-                "value": 45337,
+                "value": 43360,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 6099,
+                "value": 4572,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 43,
+                "value": 36,
                 "suffix": "",
-                "note": "Граф 14 · чтения 23 · поиски 2 · списки файлов 4"
+                "note": "Граф 6 · чтения 24 · поиски 5 · списки файлов 1"
               },
               "usefulness": {
-                "value": 6.0,
+                "value": 8.0,
                 "suffix": "/ 10",
                 "note": ""
               },
               "repeats": {
-                "value": 1,
+                "value": 15,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 2.747875,
+                "value": 2.4055333333333335,
                 "suffix": "",
                 "note": ""
               }
@@ -1749,6 +2037,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 508472,
+                "suffix": "",
+                "cachedTokens": 447930,
+                "note": ""
+              },
+              "uncached": {
+                "value": 60542,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 5409,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 36,
+                "suffix": "",
+                "note": "Граф 6 · чтения 23 · поиски 5 · списки файлов 2"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 7,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.2881,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -1820,25 +2156,25 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 634162,
+                "value": 648579,
                 "suffix": "",
-                "cachedTokens": 565504,
+                "cachedTokens": 582747,
                 "note": ""
               },
               "uncached": {
-                "value": 68658,
+                "value": 65832,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 7270,
+                "value": 6164,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 55,
+                "value": 59,
                 "suffix": "",
-                "note": "Граф 14 · чтения 38 · поиски 3"
+                "note": "Граф 5 · чтения 48 · поиски 5 · списки файлов 1"
               },
               "usefulness": {
                 "value": 8.0,
@@ -1846,12 +2182,12 @@
                 "note": ""
               },
               "repeats": {
-                "value": 5,
+                "value": 38,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 2.9349775,
+                "value": 2.8117,
                 "suffix": "",
                 "note": ""
               }
@@ -2000,6 +2336,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 327834,
+                "suffix": "",
+                "cachedTokens": 279250,
+                "note": ""
+              },
+              "uncached": {
+                "value": 48584,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 4156,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 37,
+                "suffix": "",
+                "note": "Граф 2 · чтения 29 · поиски 6"
+              },
+              "usefulness": {
+                "value": 8.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 13,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.5389833333333334,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2071,25 +2455,25 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 864310,
+                "value": 670815,
                 "suffix": "",
-                "cachedTokens": 776960,
+                "cachedTokens": 607610,
                 "note": ""
               },
               "uncached": {
-                "value": 87350,
+                "value": 63205,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 9161,
+                "value": 5278,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 64,
+                "value": 56,
                 "suffix": "",
-                "note": "Граф 28 · чтения 30 · поиски 6"
+                "note": "Граф 8 · чтения 37 · поиски 11"
               },
               "usefulness": {
                 "value": 8.0,
@@ -2097,12 +2481,12 @@
                 "note": ""
               },
               "repeats": {
-                "value": 5,
+                "value": 35,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 3.959885,
+                "value": 2.7512166666666666,
                 "suffix": "",
                 "note": ""
               }
@@ -2251,6 +2635,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 494817,
+                "suffix": "",
+                "cachedTokens": 433706,
+                "note": ""
+              },
+              "uncached": {
+                "value": 61111,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 5970,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 42,
+                "suffix": "",
+                "note": "Граф 2 · чтения 32 · поиски 7 · списки файлов 1"
+              },
+              "usefulness": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 22,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 2.7022166666666667,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2322,38 +2754,38 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 1453669,
+                "value": 845943,
                 "suffix": "",
-                "cachedTokens": 1335168,
+                "cachedTokens": 754628,
                 "note": ""
               },
               "uncached": {
-                "value": 118501,
+                "value": 91315,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 11447,
+                "value": 7625,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
                 "value": 77,
                 "suffix": "",
-                "note": "Граф 29 · чтения 42 · поиски 3 · списки файлов 3"
+                "note": "Граф 7 · чтения 52 · поиски 11 · списки файлов 7"
               },
               "usefulness": {
-                "value": 8.0,
+                "value": 9.0,
                 "suffix": "/ 10",
                 "note": ""
               },
               "repeats": {
-                "value": 11,
+                "value": 74,
                 "suffix": "",
                 "note": ""
               },
               "minutes": {
-                "value": 4.74550333333333365,
+                "value": 3.2438166666666666,
                 "suffix": "",
                 "note": ""
               }
@@ -2502,6 +2934,54 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 857185,
+                "suffix": "",
+                "cachedTokens": 763793,
+                "note": ""
+              },
+              "uncached": {
+                "value": 93392,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 6794,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 59,
+                "suffix": "",
+                "note": "Граф 2 · чтения 44 · поиски 7 · списки файлов 6"
+              },
+              "usefulness": {
+                "value": 5.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 38,
+                "suffix": "",
+                "note": ""
+              },
+              "minutes": {
+                "value": 3.123483333333333,
+                "suffix": "",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2573,38 +3053,38 @@
                 "note": "6 / 6 по критериям"
               },
               "input": {
-                "value": 912126,
+                "value": 615446,
                 "suffix": "",
-                "cachedTokens": 833792,
+                "cachedTokens": 552604,
                 "note": ""
               },
               "uncached": {
-                "value": 78334,
+                "value": 62842,
                 "suffix": "",
                 "note": ""
               },
               "output": {
-                "value": 8944,
+                "value": 5190,
                 "suffix": "",
                 "note": ""
               },
               "actions": {
-                "value": 80,
+                "value": 63,
                 "suffix": "",
-                "note": "Граф 16 · чтения 45 · поиски 14 · списки файлов 5"
+                "note": "Граф 5 · чтения 44 · поиски 10 · списки файлов 4"
               },
               "usefulness": {
-                "value": 8.0,
+                "value": 9.0,
                 "suffix": "/ 10",
                 "note": ""
               },
               "repeats": {
-                "value": 9,
+                "value": 65,
                 "suffix": "",
                 "note": "Совпавших ответов 1"
               },
               "minutes": {
-                "value": 3.66722166666666673,
+                "value": 2.4020166666666665,
                 "suffix": "",
                 "note": ""
               }
@@ -2749,6 +3229,54 @@
               },
               "minutes": {
                 "value": 3.5254833333333333,
+                "suffix": "",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": "6 / 6 по критериям"
+              },
+              "input": {
+                "value": 897674,
+                "suffix": "",
+                "cachedTokens": 815929,
+                "note": ""
+              },
+              "uncached": {
+                "value": 81745,
+                "suffix": "",
+                "note": ""
+              },
+              "output": {
+                "value": 6243,
+                "suffix": "",
+                "note": ""
+              },
+              "actions": {
+                "value": 85,
+                "suffix": "",
+                "note": "Граф 2 · чтения 53 · поиски 21 · списки файлов 9"
+              },
+              "usefulness": {
+                "value": 6.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "repeats": {
+                "value": 139,
+                "suffix": "",
+                "note": "Совпавших ответов 2"
+              },
+              "minutes": {
+                "value": 2.9607666666666668,
                 "suffix": "",
                 "note": ""
               }

@@ -255,6 +255,48 @@
             "note": ""
           }
         }
+      },
+      {
+        "id": "spannercg",
+        "label": "SpannerCG",
+        "note": "0.1.19",
+        "cells": {
+          "overall": {
+            "value": 7.966850441809607,
+            "suffix": "/ 10",
+            "note": ""
+          },
+          "declarations": {
+            "value": 399,
+            "suffix": "/ 438",
+            "note": "Полнота 91,1%"
+          },
+          "dependencies": {
+            "value": 180,
+            "suffix": "/ 210",
+            "note": "Лишних 10"
+          },
+          "relations": {
+            "value": 187,
+            "suffix": "/ 281",
+            "note": "Лишних 46 · пропущено 94"
+          },
+          "score": {
+            "value": 7.276264591439689,
+            "suffix": "/ 10",
+            "note": ""
+          },
+          "reachable": {
+            "value": 192,
+            "suffix": "/ 281",
+            "note": "В несколько переходов: 5"
+          },
+          "context": {
+            "value": 214,
+            "suffix": "/ 281",
+            "note": ""
+          }
+        }
       }
     ]
   },
@@ -471,6 +513,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -757,6 +836,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 3",
+                "note": "Лишних 1"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -973,6 +1089,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 4,
+                "suffix": "/ 4",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -1255,6 +1408,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -1500,6 +1690,43 @@
               },
               "context": {
                 "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 5,
+                "suffix": "/ 5",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 0,
+                "suffix": "/ 2",
+                "note": "Лишних 2 · пропущено 2"
+              },
+              "score": {
+                "value": 0.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": "В несколько переходов: 1"
+              },
+              "context": {
+                "value": 1,
                 "suffix": "/ 2",
                 "note": ""
               }
@@ -1753,6 +1980,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": "Лишних 0 · пропущено 3"
+              },
+              "score": {
+                "value": 4.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2002,6 +2266,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2218,6 +2519,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 3",
+                "note": "Лишних 0 · пропущено 1"
+              },
+              "score": {
+                "value": 8.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "В несколько переходов: 1"
+              },
+              "context": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -2500,6 +2838,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 5,
+                "suffix": "/ 5",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 3,
+                "suffix": "/ 4",
+                "note": "Лишних 1 · пропущено 1"
+              },
+              "score": {
+                "value": 7.5,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 3,
+                "suffix": "/ 4",
+                "note": ""
+              },
+              "context": {
+                "value": 4,
+                "suffix": "/ 4",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2753,6 +3128,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": "Лишних 1"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -2978,6 +3390,43 @@
               },
               "dependencies": {
                 "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 1"
+              },
+              "score": {
+                "value": 6.666666666666666,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
                 "suffix": "/ 2",
                 "note": "Лишних 0"
               },
@@ -3251,6 +3700,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -3467,6 +3953,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -3753,6 +4276,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 3",
+                "note": "Лишних 1"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -3969,6 +4529,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 4,
+                "suffix": "/ 4",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -4251,6 +4848,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -4496,6 +5130,43 @@
               },
               "context": {
                 "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 5,
+                "suffix": "/ 5",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 0,
+                "suffix": "/ 2",
+                "note": "Лишних 2 · пропущено 2"
+              },
+              "score": {
+                "value": 0.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": "В несколько переходов: 1"
+              },
+              "context": {
+                "value": 1,
                 "suffix": "/ 2",
                 "note": ""
               }
@@ -4749,6 +5420,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": "Лишних 0 · пропущено 3"
+              },
+              "score": {
+                "value": 4.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -4998,6 +5706,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -5214,6 +5959,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 2,
+                "suffix": "/ 3",
+                "note": "Лишних 0 · пропущено 1"
+              },
+              "score": {
+                "value": 8.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "В несколько переходов: 1"
+              },
+              "context": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -5496,6 +6278,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 5,
+                "suffix": "/ 5",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 3,
+                "suffix": "/ 4",
+                "note": "Лишних 1 · пропущено 1"
+              },
+              "score": {
+                "value": 7.5,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 3,
+                "suffix": "/ 4",
+                "note": ""
+              },
+              "context": {
+                "value": 4,
+                "suffix": "/ 4",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -5727,6 +6546,43 @@
                 "value": 4,
                 "suffix": "/ 4",
                 "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 4",
+                "note": "Лишних 1"
               },
               "relations": {
                 "value": 1,
@@ -5998,6 +6854,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": "Лишних 0 · пропущено 1"
+              },
+              "score": {
+                "value": 6.666666666666666,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 2",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -6220,6 +7113,43 @@
                 "value": 8,
                 "suffix": "/ 8",
                 "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              },
+              "context": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 7,
+                "suffix": "/ 8",
+                "note": "Полнота 87,5%"
               },
               "dependencies": {
                 "value": 3,
@@ -6548,6 +7478,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 15,
+                "suffix": "/ 15",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 14,
+                "suffix": "/ 15",
+                "note": "Лишних 2"
+              },
+              "relations": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": ""
+              },
+              "context": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -6829,6 +7796,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 17,
+                "suffix": "/ 17",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 9,
+                "suffix": "/ 9",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 4 · пропущено 2"
+              },
+              "score": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -7097,6 +8101,43 @@
               },
               "reachable": {
                 "value": 6,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 9,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 15,
+                "suffix": "/ 15",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 8,
+                "suffix": "/ 8",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.235294117647058,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
                 "suffix": "/ 9",
                 "note": ""
               },
@@ -7379,6 +8420,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 14,
+                "suffix": "/ 14",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 6,
+                "suffix": "/ 6",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 2 · пропущено 2"
+              },
+              "score": {
+                "value": 7.777777777777778,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 8,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -7656,6 +8734,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 16,
+                "suffix": "/ 16",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 7,
+                "suffix": "/ 8",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.235294117647058,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -7904,6 +9019,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": ""
+              },
+              "context": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -8238,6 +9390,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 15,
+                "suffix": "/ 15",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 14,
+                "suffix": "/ 15",
+                "note": "Лишних 2"
+              },
+              "relations": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": ""
+              },
+              "context": {
+                "value": 13,
+                "suffix": "/ 13",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -8519,6 +9708,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 17,
+                "suffix": "/ 17",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 10,
+                "suffix": "/ 10",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 4 · пропущено 2"
+              },
+              "score": {
+                "value": 7.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -8787,6 +10013,43 @@
               },
               "reachable": {
                 "value": 6,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 9,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 15,
+                "suffix": "/ 15",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 8,
+                "suffix": "/ 8",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.235294117647058,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
                 "suffix": "/ 9",
                 "note": ""
               },
@@ -9069,6 +10332,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 14,
+                "suffix": "/ 14",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 7,
+                "suffix": "/ 7",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 2 · пропущено 2"
+              },
+              "score": {
+                "value": 7.777777777777778,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 8,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -9346,6 +10646,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 16,
+                "suffix": "/ 16",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 8,
+                "suffix": "/ 9",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.235294117647058,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              },
+              "context": {
+                "value": 7,
+                "suffix": "/ 9",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -9594,6 +10931,43 @@
           {
             "id": "gitnexus",
             "label": "GitNexus",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": "Лишних 0 · пропущено 0"
+              },
+              "score": {
+                "value": 10.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": ""
+              },
+              "context": {
+                "value": 11,
+                "suffix": "/ 11",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
             "note": "",
             "cells": {
               "declarations": {
@@ -9892,6 +11266,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 35,
+                "suffix": "/ 48",
+                "note": "Полнота 72,9%"
+              },
+              "dependencies": {
+                "value": 12,
+                "suffix": "/ 12",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 15,
+                "suffix": "/ 17",
+                "note": "Лишних 15 · пропущено 2"
+              },
+              "score": {
+                "value": 6.382978723404255,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 16,
+                "suffix": "/ 17",
+                "note": "В несколько переходов: 1"
+              },
+              "context": {
+                "value": 16,
+                "suffix": "/ 17",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -10129,6 +11540,43 @@
               },
               "context": {
                 "value": 10,
+                "suffix": "/ 40",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 15,
+                "suffix": "/ 40",
+                "note": "Полнота 37,5%"
+              },
+              "dependencies": {
+                "value": 0,
+                "suffix": "/ 0",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 0,
+                "suffix": "/ 40",
+                "note": "Лишних 1 · пропущено 40"
+              },
+              "score": {
+                "value": 0.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 0,
+                "suffix": "/ 40",
+                "note": ""
+              },
+              "context": {
+                "value": 2,
                 "suffix": "/ 40",
                 "note": ""
               }
@@ -10410,6 +11858,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 9,
+                "suffix": "/ 9",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 9",
+                "note": "Лишних 1"
+              },
+              "relations": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": "Лишних 1 · пропущено 4"
+              },
+              "score": {
+                "value": 6.153846153846154,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": ""
+              },
+              "context": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -10687,6 +12172,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 9,
+                "suffix": "/ 9",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 2,
+                "suffix": "/ 9",
+                "note": "Лишних 1"
+              },
+              "relations": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": "Лишних 1 · пропущено 4"
+              },
+              "score": {
+                "value": 6.153846153846154,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": ""
+              },
+              "context": {
+                "value": 4,
+                "suffix": "/ 8",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -10931,6 +12453,43 @@
               },
               "reachable": {
                 "value": 5,
+                "suffix": "/ 8",
+                "note": ""
+              },
+              "context": {
+                "value": 8,
+                "suffix": "/ 8",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 10,
+                "suffix": "/ 10",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 6,
+                "suffix": "/ 8",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 6,
                 "suffix": "/ 8",
                 "note": ""
               },
@@ -11193,6 +12752,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 10,
+                "suffix": "/ 10",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 3,
+                "suffix": "/ 3",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 6,
+                "suffix": "/ 8",
+                "note": "Лишних 1 · пропущено 2"
+              },
+              "score": {
+                "value": 8.0,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 6,
+                "suffix": "/ 8",
+                "note": ""
+              },
+              "context": {
+                "value": 8,
+                "suffix": "/ 8",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -11438,6 +13034,43 @@
                 "note": ""
               }
             }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 18,
+                "suffix": "/ 18",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 6,
+                "suffix": "/ 10",
+                "note": "Лишних 2 · пропущено 4"
+              },
+              "score": {
+                "value": 6.666666666666666,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 6,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "context": {
+                "value": 10,
+                "suffix": "/ 10",
+                "note": ""
+              }
+            }
           }
         ]
       }
@@ -11674,6 +13307,43 @@
               },
               "reachable": {
                 "value": 7,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "context": {
+                "value": 10,
+                "suffix": "/ 10",
+                "note": ""
+              }
+            }
+          },
+          {
+            "id": "spannercg",
+            "label": "SpannerCG",
+            "note": "",
+            "cells": {
+              "declarations": {
+                "value": 18,
+                "suffix": "/ 18",
+                "note": "Полнота 100,0%"
+              },
+              "dependencies": {
+                "value": 1,
+                "suffix": "/ 1",
+                "note": "Лишних 0"
+              },
+              "relations": {
+                "value": 6,
+                "suffix": "/ 10",
+                "note": "Лишних 2 · пропущено 4"
+              },
+              "score": {
+                "value": 6.666666666666666,
+                "suffix": "/ 10",
+                "note": ""
+              },
+              "reachable": {
+                "value": 6,
                 "suffix": "/ 10",
                 "note": ""
               },
